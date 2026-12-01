@@ -1626,8 +1626,8 @@
                                 <table id="tabela_filtro">
                                     <tr>
                                         <td>
-                                            <button type="button" id="BotaoScroll" onclick="scrollLinha267(), destacarCelula('linha267')"><b>Pangea e Galileu</b></button> <!-- Pangea-Gab e Galileu -->
-                                            <button id="BotaoClique" onclick="scrollLinha267(), destacarCelula('linha267')" />
+                                            <button type="button" id="BotaoScroll" onclick="scrollLinha267(), CopiarLinha267()"><b>Pangea e Galileu</b></button> <!-- Pangea-Gab e Galileu -->
+                                            <button id="BotaoClique" onclick="scrollLinha267(), CopiarLinha267()" />
                                         </td>
                                     </tr>
                                 </table>
@@ -4691,13 +4691,14 @@
                 </tr> --> <!-- OBSOLETO -->
 
                 <tr id="l267" align="left">
-                    <td> <a id="a_tabela_redirecionamento" href="https://www.trt9.jus.br/cswiki/index.php?curid=33782" target="blank">Pangea e Galileu</a> </td>
-                    <td id="linha267" colspan="2" style="width:750px">
-                        <p style="font-weight: bold; padding: 10px; font-size: 16px;">
-                            Para acessar os sistemas Pangea e Galileu, é necessário concluir previamente o curso oferecido pela Escola Judicial (EJUD), 
-                            conforme estabelecido no Despacho 1461/2026 da Presidência do TRT4. <a style="font-weight: normal;" id="a_tabela_redirecionamento" href="https://www.trt9.jus.br/cswiki/index.php?curid=33782" target="blank">Consulte o procedimento</a>.
-                        </p>
+                    <td> Pangea e Galileu. <b>Observação:</b> Para acessar os sistemas, é necessário concluir previamente o curso oferecido pela Escola Judicial (EJUD), 
+                            conforme estabelecido no Despacho 1461/2026 da Presidência do TRT4. <a style="font-weight: normal;" id="a_tabela_redirecionamento" href="https://www.trt9.jus.br/cswiki/index.php?curid=33782" target="blank">Consulte o procedimento</a>. </td>
+                    <td style="width:750px">
+                        <button id="BotaoCopiar" onclick="CopiarLinha267()"> </button> &nbsp;
+                        <input type="text" name="" id="linha267" readonly value="CSMSJ - SSSAPJe - Seção de Sustentação de Sistemas Auxiliares ao PJe">
+                        
                     </td>
+                    <td> smsjud@trt9.jus.br </td>
                 </tr>
 
                 <tr id="l111" align="left">
