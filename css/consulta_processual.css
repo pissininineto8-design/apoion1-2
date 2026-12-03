@@ -1,0 +1,369 @@
+
+/* ==========================================
+   PAINEL DE CONSULTA PROCESSUAL - TRT9
+========================================== */
+
+.consulta-processual {
+    width: 100%;
+    max-width: 780px;
+    margin: 0px 0px 60px 10px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.10);
+    box-sizing: border-box;
+}
+
+/* CABEÇALHO */
+
+.consulta-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.consulta-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    background: #eaf1f8;
+    color: #245b91;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.consulta-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.consulta-titulo h3 {
+    margin: 0;
+    color: #252525;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.consulta-titulo span {
+    margin-left: 0px;
+    color: #7b8794;
+    font-size: 14px;
+}
+
+.consulta-tag {
+    padding: 5px 9px;
+    color: #245b91;
+    background: #eaf1f8;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* DESCRIÇÃO */
+
+.consulta-descricao {
+    margin: 0 0 15px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* CAMPO E BOTÃO */
+
+.consulta-campo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.consulta-campo input {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #334155;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+.consulta-campo input:focus {
+    background: #ffffff;
+    border-color: #245b91;
+}
+
+.consulta-campo button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    height: 44px;
+    padding: 0 20px;
+    color: #ffffff;
+    background: #245b91;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.consulta-campo button:hover {
+    background: #194675;
+    transform: translateY(-1px);
+}
+
+/* RODAPÉ */
+
+.consulta-rodape {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 480px) {
+    .consulta-processual {
+        padding: 15px;
+    }
+
+    .consulta-titulo h3 {
+        font-size: 20px;
+    }
+
+    .consulta-titulo span {
+        font-size: 10px;
+    }
+
+    .consulta-tag {
+        display: none;
+    }
+
+    .consulta-campo {
+        flex-direction: column;
+    }
+
+    .consulta-campo input,
+    .consulta-campo button {
+        width: 100%;
+    }
+}
+
+
+/* ==========================================
+   ACESSOS COMPLEMENTARES
+========================================== */
+
+.consulta-acessos {
+    margin-top: 20px;
+    padding-top: 17px;
+    border-top: 1px solid #e5eaf0;
+}
+
+.consulta-acessos-titulo h4 {
+    margin: 0 0 5px;
+    color: #334155;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.consulta-acessos-titulo p {
+    margin: 0 0 14px;
+    color: #8491a1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* BOTÕES */
+
+.consulta-acessos-botoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.consulta-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    flex: 1;
+    min-width: 0;
+    min-height: 42px;
+    padding: 9px 12px;
+    color: #345879;
+    background: #f7f9fc;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.consulta-link > i:first-child {
+    color: #245b91;
+    font-size: 14px;
+}
+
+.consulta-link .externo {
+    margin-left: auto;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.consulta-link:hover {
+    color: #245b91;
+    background: #edf3f9;
+    border-color: #b9cde0;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(36, 91, 145, 0.08);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .consulta-acessos-botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .consulta-link {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ==========================================
+   PADRONIZAÇÃO DA TIPOGRAFIA
+========================================== */
+
+/* TÍTULOS - COURIER NEW */
+
+.consulta-titulo h3,
+.consulta-acessos-titulo h4 {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+}
+
+/* DEMAIS TEXTOS - FONTE PADRÃO DO SITE */
+
+.consulta-processual,
+.consulta-processual p,
+.consulta-processual span,
+.consulta-processual input,
+.consulta-processual button,
+.consulta-processual a {
+    font-family: inherit;
+}
+
+
+/* ==========================================
+   CONSULTA DE INFORMAÇÕES
+========================================== */
+
+.consulta-informacoes {
+    margin-top: 20px;
+    padding-top: 17px;
+    border-top: 1px solid #e5eaf0;
+}
+
+.consulta-informacoes-titulo h4 {
+    margin: 0 0 5px;
+    color: #334155;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.consulta-informacoes-titulo p {
+    margin: 0 0 14px;
+    color: #8491a1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* GRID DE ATALHOS */
+
+.consulta-informacoes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* BOTÕES */
+
+.consulta-info-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 62px;
+    padding: 9px 8px;
+    box-sizing: border-box;
+
+    color: #345879;
+    background: #f7f9fc;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+
+    transition: all 0.2s ease;
+}
+
+.consulta-info-link i {
+    color: #245b91;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.consulta-info-link:hover {
+    color: #245b91;
+    background: #edf3f9;
+    border-color: #b9cde0;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(36, 91, 145, 0.08);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .consulta-informacoes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 350px) {
+    .consulta-informacoes-grid {
+        grid-template-columns: 1fr;
+    }
+}

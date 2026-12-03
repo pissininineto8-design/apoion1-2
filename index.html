@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/banner.css">
     <link rel="stylesheet" href="css/avisos.css">
     <link rel="stylesheet" href="css/popup_duvidas.css">
+    <link rel="stylesheet" href="css/consulta_processual.css">
     <script src="js/script_index.js"></script>
     <script src="js/scroll.js"></script>
     <script src="js/ancoras.js"></script>
@@ -34,7 +35,6 @@
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             lerMais_index_1a();
-            lerMais_index_2a();
             lerMais_index_3a();
             showSlides();
         });
@@ -280,26 +280,6 @@
 
                         -->
 
-                        <li class="aviso" data-data="2026-12-01">
-                            <p class="aviso-texto">
-                               <span class="aviso-titulo">FALHA GERAL:</span>
-                                     "Micros do Cajuru com Mensagem de "Função Incorreta"."
-                                      Tarefa:
-                               <span class="aviso-tarefa">562761</span>.
-                                      Data:
-                               <span class="aviso-data">01/12/2026</span>.
-                            </p><br>
-                        </li>
-                        <li class="aviso" data-data="2026-11-16">
-                            <p class="aviso-texto">
-                               <span class="aviso-titulo">ORIENTAÇÃO:</span>
-                                     "Remoção do Acesso ao Painel Antigo do PJe."
-                                      Tarefa:
-                               <span class="aviso-tarefa">R305409</span>.
-                                      Data:
-                               <span class="aviso-data">16/11/2026</span>.
-                            </p><br>
-                        </li>
                         <li class="aviso" data-data="2026-10-08">
                             <p class="aviso-texto">
                                <span class="aviso-titulo">FALHA GERAL:</span>
@@ -318,16 +298,6 @@
                                <span class="aviso-tarefa">558068</span>.
                                       Data:
                                <span class="aviso-data">09/09/2026</span>.
-                            </p><br>
-                        </li>
-                        <li class="aviso" data-data="2026-08-03">
-                            <p class="aviso-texto">
-                               <span class="aviso-titulo">FALHA GERAL:</span>
-                                     "PJe - Erros de Compatibilidade com a Extensão maisPJe após a Atualização."
-                                      Tarefa:
-                               <span class="aviso-tarefa">555608</span>.
-                                      Data:
-                               <span class="aviso-data">03/08/2026</span>.
                             </p><br>
                         </li>
                         <li class="aviso" data-data="2026-06-09">
@@ -354,34 +324,177 @@
             <article id="article-paginas">
             <div id="divisao1">
 
-            <div class="menu-container">
-                <a href='Paginas/procedimentos.html'> 
-                    <div class="menu-item">
-                    <img id="boxa1" src='Imagens/procedimentos.png' alt='Procedimentos' title='Acesso à Página de Procedimentos' width='100' height='100'>
-                    
-                </div><br><p style="padding-left: 5px;"><b>Procedimentos</b></p>
-                </a>
-                <a href='Paginas/redirecionamento.html'> 
-                    <div class="menu-item">
-                    <img id="boxa1" src='Imagens/redirecionamento.png' alt='Redirecionamento' title='Acesso à Planilha de Redirecionamento' width='100' height='100'>
-                    
-                </div><br><p><b>Redirecionamento</b></p>
-                </a>
-                <a href='Paginas/sistemas.html'> 
-                    <div class="menu-item">
-                    <img id="boxa1" src='Imagens/sistemas.png' alt='Sistemas' title='Acesso à Página de Sistemas' width='150' height='100'>
-                    
-                </div><br><p style="padding-left: 40px;"><b>Sistemas</b></p>
-                </a>
-                <a href='Paginas/paginan1.html?destino=informacoes_adversas'> 
-                    <div class="menu-item">
-                    <img id="boxa1" src='Imagens/informacoes.png' alt='Informações' title='Acesso à Seção de Informações Adversas do N1' width='100' height='100'>
-                    
-                </div><br><p style="padding-left: 20px;"><b>Informações</b></p>
-                </a>
-            </div><br><br>
 
-                    <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> LINKS E ATALHOS </font></h2><br>
+
+                    <div class="consulta-processual">
+
+                        <div class="consulta-cabecalho">
+
+                            <div class="consulta-titulo">
+                                <h3>Consulta de Processos</h3>
+                                <span>PJe - Tribunal Regional do Trabalho da 9ª Região</span>
+                            </div>
+
+                            <span class="consulta-tag">TRT9</span>
+                        </div>
+
+                        <!--<p class="consulta-descricao">
+                            Informe o número do processo para acessar diretamente
+                            sua consulta processual.
+                        </p>-->
+
+                        <div class="consulta-campo">
+                            <input
+                                type="text"
+                                id="numeroProcesso"
+                                placeholder="Número do processo CNJ"
+                                maxlength="25"
+                                inputmode="numeric"
+                            >
+
+                            <button onclick="consultarProcesso()">
+                                Consultar
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+
+                    <!-- ACESSOS COMPLEMENTARES -->
+                    <div class="consulta-acessos">
+
+                        <div class="consulta-acessos-titulo">
+                            <h4>OUTROS AMBIENTES DE CONSULTA</h4>
+                            <p>
+                                Utilize os links abaixo para consultar processos
+                                ou realizar testes em outros ambientes do TRT9.
+                            </p>
+                        </div>
+
+                        <div class="consulta-acessos-botoes">
+
+                            <a href="https://www.trt9.jus.br/siju/autosdigitais/index.xhtml"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="consulta-link">
+
+                                <i class="fa-solid fa-folder-open"></i>
+                                <span>SIJU</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square externo"></i>
+                            </a>
+
+                            <a href="https://pje-homologacao.trt9.jus.br/trt/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="consulta-link">
+
+                                <i class="fa-solid fa-flask"></i>
+                                <span>PJe Homologação</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square externo"></i>
+                            </a>
+
+                            <a href="https://pje-treinamento.trt9.jus.br/trt/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="consulta-link">
+
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <span>PJe Treinamento</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square externo"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                <!-- ======================================
+                    CONSULTA DE INFORMAÇÕES
+                ====================================== -->
+
+                <div class="consulta-informacoes">
+
+                    <div class="consulta-informacoes-titulo">
+                        <h4>Consulta de Informações</h4>
+                        <p>
+                            Acesse orientações, procedimentos e ferramentas
+                            de apoio utilizadas pela CSTI.
+                        </p>
+                    </div>
+
+                    <div class="consulta-informacoes-grid">
+
+                        <a href="Paginas/procedimentos.html"
+                        class="consulta-info-link">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                            <span>Procedimentos</span>
+                        </a>
+
+                        <a href="Paginas/redirecionamento.html"
+                        class="consulta-info-link">
+                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                            <span>Redirecionamento</span>
+                        </a>
+
+                        <a href="Paginas/sistemas.html"
+                        class="consulta-info-link">
+                            <i class="fa-solid fa-gears"></i>
+                            <span>Sistemas</span>
+                        </a>
+
+                        <a href="Paginas/paginan1.html?destino=informacoes_adversas"
+                        class="consulta-info-link">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Informações</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                </div>
+
+                <script src="js/consulta_processual.js"></script>
+
+                <div class="menu-container2">
+
+                    <a href="Paginas/paginan1.html">
+                        <div class="menu-item-justino">
+                            <img src="Imagens/apoion1.png" alt="N1"
+                                title="Acessar a Página de Orientações N1"
+                                width="150" height="100">
+                        </div>
+                        <br>
+                        <p class="titulo-menu" align="center">
+                            <b>APOIO N1</b>
+                        </p>
+                    </a>
+
+                    <a href="Paginas/paginan2.html">
+                        <div class="menu-item-justino">
+                            <img src="Imagens/apoion2.png" alt="N2"
+                                title="Acessar a Página de Orientações N2"
+                                width="150" height="100">
+                        </div>
+                        <br>
+                        <p class="titulo-menu" align="center">
+                            <b>APOIO N2</b>
+                        </p>
+                    </a>
+
+                    <a href="Paginas/Treinamento_Urgencia_Justino.html" target="_blank">
+                        <div class="menu-item-justino">
+                            <img src="Imagens/mascote_justino_fundo.png"
+                                alt="Procedimentos"
+                                title="Acesso à Página de Treinamento do Justino"
+                                width="160" height="110">
+                        </div>
+                        <br>
+                        <p class="titulo-menu" align="center">
+                            <b>MASCOTE JUSTINO</b>
+                        </p>
+                    </a>
+
+                </div><br><br>
+
+                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> LINKS E ATALHOS </font></h2><br>
                     <div id="div_atalhos_index" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
                         <h4><button onclick="lerMais_index_1(), lerMais_index_1a()" id="btLeiaMais_index_1"><span id="imagem_index_1"></span> <b style="font-family: Courier New, monospace;">ATALHOS DO WINDOWS</b></button></h4>
                         <span id="mostrar_mais_index_1"></span><span id="maiss_index_1">
@@ -466,7 +579,7 @@
                             </ul>
                         </span>
                     </div><br><br>
-                                        <div id="div_atalhos_index" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
+                        <div id="div_atalhos_index" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
                         <h4><button onclick="lerMais_index_3(), lerMais_index_3a()" id="btLeiaMais_index_3"><span id="imagem_index_3"></span> <b style="font-family: Courier New, monospace;">SOFTWARES E PLUGINS</b></button></h4>
                         <span id="mostrar_mais_index_3"></span><span id="maiss_index_3">
                             <br>
@@ -478,16 +591,8 @@
                             <p id="p_softwares"><font size="3">Emissor Soluti - <a id="a_softwares" style="font-family: Lucida Bright" href="Softwares/Emissor.jnlp" target="_blank">Emissor.jnlp</a></font></p><br>
                             <p id="p_softwares"><font size="3">Renovação Soluti - <a id="a_softwares" style="font-family: Lucida Bright" href="Softwares/Renovacao.jnlp" target="_blank">Renovacao.jnlp</a></font></p><br>
                         </span>
-                    </div><br><br>
-
-                    <div id="div_atalhos_index" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
-                        <h4><button onclick="lerMais_index_2(), lerMais_index_2a()" id="btLeiaMais_index_2"><span id="imagem_index_2"></span> <b style="font-family: Courier New, monospace;">ATALHOS EM GERAL</b></button></h4>
-                        <span id="mostrar_mais_index_2"></span><span id="maiss_index_2">
-                            <br>
-                            <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://docs.google.com/spreadsheets/d/177A-isBNle3KCjzltfI9U5B8Zwb7KG1dPMJtyzWX640/edit#gid=1680740765" target="_blank">Planilha de Softwares Homologados</a></font></p><br>
-                            <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://mfa.trt9.jus.br/home" target="_blank">Link Para Configuração do MFA</a></font></p>
-                        </span>
-                    </div><br><br>
+                    </div><br><br><br>
+                 
 
                     <!-- <div id="menu_paginas">
 
@@ -502,7 +607,101 @@
 
                 </div>
 
-                    <script>
+                <div id="divisao2">
+
+                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> GUIAS INTERATIVOS </font></h2><br>
+                    <div style="padding-left: 10px;">
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/Guia_Interativo_Action_Mixer_1.3.6.html' target="_blank">Action Mixer</a></h3>
+                                    <p>&nbsp;"Orientações para resolução de problemas conhecidos".</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/Guia_Interativo_Action_Mixerzinho_Jogo.html' target="_blank">Actionmixerzinho</a></h3>
+                                    <p>&nbsp;"Guia alternativo do Action Mixer, em formato de Jogo".</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/Guia Instalação Office 2013.html' target="_blank">Microsoft Office 2013</a></h3>
+                                    <p>&nbsp;"Orientações para instalação do Microsoft Office 2013".</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/guia_interativo_pje_cadastro_servidores.html' target="_blank">PJe Cadastro de Usuários</a></h3>
+                                    <p>&nbsp;"Cadastro de servidores e estagiários no PJe".</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/Guia_Interativo_PJe_Desarquivamento_TRT9.html' target="_blank">PJe Fluxo de Desarquivamento</a></h3>
+                                    <p>&nbsp;"Desarquivamento de processos no PJe".</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div><br>      
+
+                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> PÁGINAS INFORMATIVAS </font></h2><br>
+                    <div style="padding-left: 10px;">
+                        <div class='container_index'>
+                            <ul align="left" class="styled-list" style="padding-left: 0px;">
+                                <li>
+                                    <h3><a href='Paginas/orientacoes.html'>Orientações</a></h3>
+                                    <p>&nbsp;"Informações e orientações gerais".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/glossario.html'>Glossário</a></h3>
+                                    <p>&nbsp;"Lista de termos jurídicos".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/cidades.html'>Cidades</a></h3>
+                                    <p>&nbsp;"Lotações de todas as unidades separadas por município".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/400.html'>Edifício VM400</a></h3>
+                                    <p>&nbsp;"Lotações do prédio VM400".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/147.html'>Edifício VM147</a></h3>
+                                    <p>&nbsp;"Lotações do prédio VM147".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/528.html'>Edifício RB528</a></h3>
+                                    <p>&nbsp;"Lotações do prédio RB528".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/digitalizacao.html'>Pastas de Digitalização</a></h3>
+                                    <p>&nbsp;"Pastas de documentos digitalizados dos locais".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/rangeip.html'>Ranges IP</a></h3>
+                                    <p>&nbsp;"Ranges de IP dos locais".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/malote.html'>Malote</a></h3>
+                                    <p>&nbsp;"Programação do malote em todo o estado".</p>
+                                </li>
+                                <li>
+                                    <h3><a href='Paginas/ramais.html'>Contatos</a></h3>
+                                    <p>&nbsp;"Lista de contatos das unidades do TRT9 e Externos".</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div><br>
+
+                     <script>
                         // Formatação de data e hora ----------------------------------
                         function relogio() {	
                             let horario = new Date();
@@ -555,125 +754,7 @@
                         }
                     </style>
 
-                <div id="divisao2">
-
-                <div class="menu-container">
-                
-                <a href='Paginas/paginan1.html'> 
-                    <div class="menu-item-justino">
-                    <img src='Imagens/apoion1.png' alt='N1' title='Acessar a Página de Orientações N1' width='200' height='120'>
-                    
-                </div><br><p align="center" style="padding-left: 5px;"><b>Apoio N1</b></p>
-                </a>
-                <a href='Paginas/paginan2.html'> 
-                    <div class="menu-item-justino">
-                    <img src='Imagens/apoion2.png' alt='N2' title='Acessar a Página de Orientações N2' width='200' height='120'>
-                    
-                </div><br><p align="center" style="padding-left: 5px;"><b>Apoio N2</b></p>
-                </a>
-                <a href='Paginas/Treinamento_Urgencia_Justino.html' target="_blank"> 
-                    <div class="menu-item-justino">
-                    <img src='Imagens/mascote_justino_fundo.png' alt='Procedimentos' title='Acesso à Página de Treinamento do Justino' width='200' height='150'>
-                    
-                </div><br><p align="center" style="padding-left: 5px;"><b>Mascote Justino</b></p>
-                </a>
-
-                </div><br><br>
-
-                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> GUIAS INTERATIVOS </font></h2><br>
-                    <div style="padding-left: 10px;">
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/Guia_Interativo_Action_Mixer_1.3.6.html' target="_blank">Action Mixer</a></h3>
-                                    <p>&nbsp;"Orientações para resolução de problemas conhecidos".</p>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/Guia_Interativo_Action_Mixerzinho_Jogo.html' target="_blank">Actionmixerzinho</a></h3>
-                                    <p>&nbsp;"Guia alternativo do Action Mixer, em formato de Jogo".</p>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/Guia Instalação Office 2013.html' target="_blank">Microsoft Office 2013</a></h3>
-                                    <p>&nbsp;"Orientações para instalação do Microsoft Office 2013".</p>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/guia_interativo_pje_cadastro_servidores.html' target="_blank">PJe Cadastro de Usuários</a></h3>
-                                    <p>&nbsp;"Cadastro de servidores e estagiários no PJe".</p>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/Guia_Interativo_PJe_Desarquivamento_TRT9.html' target="_blank">PJe Fluxo de Desarquivamento</a></h3>
-                                    <p>&nbsp;"Desarquivamento de processos no PJe".</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div><br>
-
-                                        <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> PÁGINAS INFORMATIVAS </font></h2><br>
-                    <div style="padding-left: 10px;">
-                        <div class='container_index'>
-                            <ul align="left" class="styled-list" style="padding-left: 0px;">
-                                <li>
-                                    <h3><a href='Paginas/orientacoes.html'>Orientações</a></h3>
-                                    <p>&nbsp;"Informações e orientações gerais".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/glossario.html'>Glossário</a></h3>
-                                    <p>&nbsp;"Lista de termos jurídicos".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/cidades.html'>Cidades</a></h3>
-                                    <p>&nbsp;"Lotações de todas as unidades separadas por município".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/400.html'>Edifício VM400</a></h3>
-                                    <p>&nbsp;"Lotações do prédio VM400".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/147.html'>Edifício VM147</a></h3>
-                                    <p>&nbsp;"Lotações do prédio VM147".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/528.html'>Edifício RB528</a></h3>
-                                    <p>&nbsp;"Lotações do prédio RB528".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/digitalizacao.html'>Pastas de Digitalização</a></h3>
-                                    <p>&nbsp;"Pastas de documentos digitalizados dos locais".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/rangeip.html'>Ranges IP</a></h3>
-                                    <p>&nbsp;"Ranges de IP dos locais".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/malote.html'>Malote</a></h3>
-                                    <p>&nbsp;"Programação do malote em todo o estado".</p>
-                                </li>
-                                <li>
-                                    <h3><a href='Paginas/ramais.html'>Contatos</a></h3>
-                                    <p>&nbsp;"Lista de contatos das unidades do TRT9 e Externos".</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div><br>
-
                 </div><br><br><br><br><br>
-
                 
         </div>
 

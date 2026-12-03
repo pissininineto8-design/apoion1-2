@@ -440,6 +440,7 @@ display: none;
 #article-paginas {
     margin-left: 35px;
     margin-right: 40px;
+    align-items: flex-start;
 }
 
 #article-paginan1 {
@@ -1079,7 +1080,19 @@ display: none;
 
 .menu-container {
     display: flex;
-    margin-right: 50px;
+    margin: 20px 60px 15px 0px;
+}
+
+.menu-container2 {
+    display: flex;
+    margin: 0px 160px 15px 90px;
+}
+
+.menu-container2 .titulo-menu,
+.menu-container2 .titulo-menu b {
+    font-family: "Courier New", monospace !important;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .menu-item {
@@ -1105,8 +1118,8 @@ display: none;
 }
 
 .menu-item-justino {
-    width: 210px;
-    height: 140px;
+    width: 180px;
+    height: 110px;
     display: flex;
     justify-content: center;
     align-items: center;
