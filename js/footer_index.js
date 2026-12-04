@@ -229,38 +229,39 @@ const rodape=
     "<ul class='links'>"+
                  "<li align='left'><h4 style='color: white;'>Sistemas</h4><br>"+
                  "<!-- Assyst NET (Usuários Externos), Assyst NET (Usuários Internos), Gertoken, PJe, PJe Mídias CNJ, PJe Mídias TRT9 -->" +
-                 "<!-- Assyst NET (Usuarios Externos), Assyst NET (Usuarios Internos), PJe Mídias TRT9, Pje Midias TRT9, Vetor, MFA VPN TRT9, M&#237;dias JT, Midias JT, CNJ - Corporativo (SCA), Chat-JT, Chat JT, https://suporteti.trt9.jus.br/assystnet/#signup, " +
+                 "<!-- Assyst NET (Usuarios Externos), Assyst NET (Usuarios Internos), PJe Mídias TRT9, Pje Midias TRT9, Vetor, MFA VPN TRT9, M&#237;dias JT, Midias JT, CNJ - Corporativo (SCA), Chat-JT, Chat JT, GPREC, SIJU, SISCONDJ-TJ, https://suporteti.trt9.jus.br/assystnet/#signup, " +
                  "https://csti.trt9.jus.br/assystnet, https://web01/gertoken/, https://mfa.trt9.jus.br/ " +
-                 "https://pje.trt9.jus.br/trt/, https://www.trt9.jus.br/pjemidias/web/site/login, https://www.trt9.jus.br/vetor, https://corporativo.cnj.jus.br/, https://midias.jt.jus.br, https://ia.jt.jus.br/chat/ --></li>" +
+                 "https://pje.trt9.jus.br/trt/, https://www.trt9.jus.br/pjemidias/web/site/login, https://www.trt9.jus.br/vetor, https://corporativo.cnj.jus.br/, https://midias.jt.jus.br, https://ia.jt.jus.br/chat/, https://pje.trt9.jus.br/gprec, https://www.trt9.jus.br/siju/autosdigitais/index.xhtml, https://www.trt9.jus.br/siscondjtrtpr/login.jsp --></li>" +
                  "<li><a href='https://suporteti.trt9.jus.br/assystnet/#signup' target='_blank'> <button id='botao_links'>Assyst NET (Usu&aacute;rios Externos)</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://csti.trt9.jus.br/assystnet' target='_blank'> <button id='botao_links'>Assyst NET (Usu&aacute;rios Internos)</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://ia.jt.jus.br/chat/' target='_blank'> <button id='botao_links'>Chat-JT</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://corporativo.cnj.jus.br/' target='_blank'> <button id='botao_links'>CNJ - Corporativo (SCA)</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://web01/gertoken/' target='_blank'> <button id='botao_links'>Gertoken</button></a><!-- Sistemas --></li>" +
+                 "<li><a href='https://pje.trt9.jus.br/gprec' target='_blank'> <button id='botao_links'>GPrec</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://mfa.trt9.jus.br/' target='_blank'> <button id='botao_links'>MFA VPN TRT9</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://midias.jt.jus.br' target='_blank'> <button id='botao_links'>M&#237;dias JT</button></a><!-- Midias JT--><!-- Sistemas --></li>" +
                  "<li><a href='https://pje.trt9.jus.br/trt/' target='_blank'> <button id='botao_links'>PJe</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://www.trt9.jus.br/pjemidias/web/site/login' target='_blank'> <button id='botao_links'>PJe M&iacute;dias TRT9</button></a><!-- Sistemas, PJe Midias TRT9 --></li>"+
+                 "<li><a href='https://www.trt9.jus.br/siju/autosdigitais/index.xhtml' target='_blank'> <button id='botao_links'>SIJU (Autos Digitais)</button></a><!-- Sistemas --></li>" +
+                 "<li><a href='https://www.trt9.jus.br/siscondjtrtpr/login.jsp' target='_blank'> <button id='botao_links'>SISCONDJ-TJ</button></a><!-- Sistemas --></li>" +
                  "<li><a href='https://www.trt9.jus.br/vetor' target='_blank'> <button id='botao_links'>Vetor</button></a><!-- Sistemas --></li>"+
             "</ul>"+
                  "<ul class='links'>"+
                  "<li><h4 style='color: white;'>Sistemas Externos</h4><br>"+
-                 "<!-- DJEN, Falcão, Falcao, GPrec, Malote Digital, PJe Mídias CNJ, PJe Midias CNJ, Portal do SIGEO, PROAD, SIGEO AJ-JT (Consulta de Perito), SIJU, SISCONDJ-TJ, Escritório Digital (CNJ), Escritorio, Galileu " +
-                 "https://comunica.pje.jus.br/, https://jurisprudencia.jt.jus.br/jurisprudencia-nacional/home, https://pje.trt9.jus.br/gprec, https://malotedigital.jt.jus.br/malotedigital/login.jsf, " +
-                 "https://midias.pje.jus.br/midias/web/site/login, https://portal.sigeo.jt.jus.br/, https://www.trt9.jus.br/proad, https://aj.sigeo.jt.jus.br/aj2/internetaberto/profissionais.jsf, https://www.trt9.jus.br/siju/autosdigitais/index.xhtml, " + 
-                 "https://www.trt9.jus.br/siscondjtrtpr/login.jsp, https://escritoriodigital.jus.br/escritoriodigital/login.faces, https://galileu.trt4.jus.br/login --></li>"+
+                 "<!-- DJEN, Falcão, Falcao, Malote Digital, PJe Mídias CNJ, PJe Midias CNJ, Portal do SIGEO, PROAD, SIGEO AJ-JT (Consulta de Perito), Escritório Digital (CNJ), Escritorio, Galileu, JUS BR, JUS.BR " +
+                 "https://comunica.pje.jus.br/, https://jurisprudencia.jt.jus.br/jurisprudencia-nacional/home, https://malotedigital.jt.jus.br/malotedigital/login.jsf, " +
+                 "https://midias.pje.jus.br/midias/web/site/login, https://portal.sigeo.jt.jus.br/, https://www.trt9.jus.br/proad, https://aj.sigeo.jt.jus.br/aj2/internetaberto/profissionais.jsf, " + 
+                 "https://escritoriodigital.jus.br/escritoriodigital/login.faces, https://galileu.trt4.jus.br/login, https://www.jus.br/ --></li>"+
                  "<li><a href='https://comunica.pje.jus.br/' target='_blank'> <button id='botao_links'>DJEN</button></a><!-- Sistemas Externos --></li>" +
                  "<li><a href='https://escritoriodigital.jus.br/escritoriodigital/login.faces' target='_blank'> <button id='botao_links'>Escritório Digital (CNJ)</button></a><!-- Sistemas Externos, Escritorio --></li>" +
                  "<li><a href='https://jurisprudencia.jt.jus.br/jurisprudencia-nacional/home' target='_blank'> <button id='botao_links'>Falc&atilde;o</button></a><!-- Sistemas Externos, Falcao --></li>" +
                  "<li><a href='https://galileu.trt4.jus.br/login' target='_blank'> <button id='botao_links'>Galileu</button></a><!-- Sistemas Externos, Galileu --></li>" +
-                 "<li><a href='https://pje.trt9.jus.br/gprec' target='_blank'> <button id='botao_links'>GPrec</button></a><!-- Sistemas Externos --></li>" +
+                 "<li><a href='https://www.jus.br/' target='_blank'> <button id='botao_links'>JUS BR</button></a><!-- Sistemas Externos --></li>" +
                  "<li><a href='https://malotedigital.jt.jus.br/malotedigital/login.jsf' target='_blank'> <button id='botao_links'>Malote Digital</button></a><!-- Sistemas Externos --></li>" +
                  "<li><a href='https://midias.pje.jus.br/midias/web/site/login' target='_blank'> <button id='botao_links'>PJe M&iacute;dias CNJ</button></a><!-- Sistemas Externos, PJe Midias CNJ --></li>"+
                  "<li><a href='https://portal.sigeo.jt.jus.br/' target='_blank'> <button id='botao_links'>Portal do SIGEO</button></a><!-- Sistemas Externos --></li>" +
                  "<li><a href='https://www.trt9.jus.br/proad' target='_blank'> <button id='botao_links'>PROAD</button></a><!-- Sistemas Externos --></li>" +
                  "<li><a href='https://aj.sigeo.jt.jus.br/aj2/internetaberto/profissionais.jsf' target='_blank'> <button id='botao_links'>SIGEO AJ-JT (Consulta de Perito)</button></a><!-- Sistemas Externos --></li>" +
-                 "<li><a href='https://www.trt9.jus.br/siju/autosdigitais/index.xhtml' target='_blank'> <button id='botao_links'>SIJU</button></a><!-- Sistemas Externos --></li>" +
-                 "<li><a href='https://www.trt9.jus.br/siscondjtrtpr/login.jsp' target='_blank'> <button id='botao_links'>SISCONDJ-TJ</button></a><!-- Sistemas Externos --></li>" +
             "</ul>"+  
             "<ul class='links'>"+
                 "<li><h4 style='color: white;'>Sistemas Voltados a CSTI</h4><br>"+
@@ -310,7 +311,7 @@ const rodape=
     "<br><br>"+
 "</div>" +
 "</div>" +
-"<p id='versao'>Vers&atilde;o 0.1.30</p>"+
+"<p id='versao'>Vers&atilde;o 0.1.31</p>"+
 "</article>"+
 "</footer>"
 foot.innerHTML+=rodape

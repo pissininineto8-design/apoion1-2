@@ -692,15 +692,17 @@ display: none;
 }
 
 .container_index {
+    width: clamp(900px, 50%, 850px); /*Para definir a responsividade do texto.*/
     display: flex;
     justify-content: space-between;
 }
 
 #divisao2 {
-    width: clamp(100px, 50%, 700px); /*Para definir a responsividade do texto.*/
+    width: clamp(100px, 50%, 850px); /*Para definir a responsividade do texto.*/
     position: relative;
-    margin-left: 50px;
+    margin-left: 20px;
     display: inline-table;
+    
 }
 
 #div1 {
@@ -917,7 +919,7 @@ display: none;
 
 #div_atalhos_index {
     margin-left: 10px;
-    width: 90%;
+    width: clamp(660px, 50%, 850px); /*Para definir a responsividade do texto.*/
     display: inline-table;
 }
 
@@ -981,6 +983,7 @@ display: none;
     padding: 0;
     margin: 0;
     max-width: 900px;
+    width: clamp(675px, 50%, 675px); /*Para definir a responsividade do texto.*/
 }
 
 .styled-list li {
