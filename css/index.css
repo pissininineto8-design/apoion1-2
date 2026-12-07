@@ -44,35 +44,35 @@ footer {
 /* Media query para telas menores que 950px de altura */
 @media (max-height: 950px) {
     .voltar {
-        top: 820px; /* Mover o bot�o para cima */
+        top: 660px; /* Mover o bot�o para cima */
     }
 }
 
 /* Media query para telas menores que 890px de altura */
 @media (max-height: 890px) {
     .voltar {
-        top: 770px; /* Mover o bot�o ainda mais para cima */
+        top: 600px; /* Mover o bot�o ainda mais para cima */
     }
 }
 
 /* Media query para telas menores que 850px de altura */
 @media (max-height: 850px) {
     .voltar {
-        top: 720px; /* Mover o bot�o ainda mais para cima */
+        top: 560px; /* Mover o bot�o ainda mais para cima */
     }
 }
 
 /* Media query para telas menores que 790px de altura */
 @media (max-height: 790px) {
     .voltar {
-        top: 670px; /* Mover o bot�o ainda mais para cima */
+        top: 500px; /* Mover o bot�o ainda mais para cima */
     }
 }
 
 /* Media query para telas menores que 650px de altura */
 @media (max-height: 650px) {
     .voltar {
-        top: 620px; /* Mover o bot�o ainda mais para cima */
+        top: 360px; /* Mover o bot�o ainda mais para cima */
     }
 }
 
@@ -111,6 +111,91 @@ footer {
 }
 
 #BotaoVoltar i {
+    pointer-events: none;
+}
+
+.descer {
+  position: fixed;
+  /* deixando o elemento na posi��o desejada */
+  bottom: 20px;
+  right: 20px;
+  top: 1000px;
+  /* apenas para apar�ncia */
+  width: 80px;
+  height: 80px;
+  z-index: 9999;
+}
+
+/* Media query para telas menores que 950px de altura */
+@media (max-height: 950px) {
+    .descer {
+        top: 720px; /* Mover o bot�o para cima */
+    }
+}
+
+/* Media query para telas menores que 890px de altura */
+@media (max-height: 890px) {
+    .descer {
+        top: 660px; /* Mover o bot�o ainda mais para cima */
+    }
+}
+
+/* Media query para telas menores que 850px de altura */
+@media (max-height: 850px) {
+    .descer {
+        top: 620px; /* Mover o bot�o ainda mais para cima */
+    }
+}
+
+/* Media query para telas menores que 790px de altura */
+@media (max-height: 790px) {
+    .descer {
+        top: 560px; /* Mover o bot�o ainda mais para cima */
+    }
+}
+
+/* Media query para telas menores que 650px de altura */
+@media (max-height: 650px) {
+    .descer {
+        top: 420px; /* Mover o bot�o ainda mais para cima */
+    }
+}
+
+#BotaoDescer {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    border-left: 4px solid #003b70;
+    background: #005bac;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#BotaoDescer i {
+  font-size: 18px;
+  color: white;
+}
+
+#BotaoDescer:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  background: #004080;
+  transform: translateY(-3px);
+}
+
+#BotaoDescer.hidden {
+    opacity: 0; /* Torna o bot�o invis�vel */
+    pointer-events: none; /* Impede a intera��o com o bot�o */
+}
+
+#BotaoDescer i {
     pointer-events: none;
 }
 

@@ -55,6 +55,23 @@
                 button.classList.add('hidden');
             }
         });
+
+        document.addEventListener('DOMContentLoaded', function () {
+            var button = document.getElementById('BotaoDescer');
+            button.classList.add('hidden'); // Garantir que o botão comece oculto ao carregar a página
+        });
+
+        document.addEventListener('scroll', function () {
+            var button = document.getElementById('BotaoDescer');
+            var triggerHeight = 250; // Altura em pixels na qual o botão deve aparecer
+
+            if (window.scrollY >= triggerHeight) {
+                button.classList.remove('hidden');
+            } else {
+                button.classList.add('hidden');
+            }
+        });
+
     </script>
 
     <nav id="menu">
@@ -62,11 +79,19 @@
             <li><a href="atalhos2.html"> Templates N1</a></li>
         </ul>
     </nav>
+    
     <div class="voltar">
             <button id="BotaoVoltar" alt="Voltar ao Topo" title="Voltar ao Topo" onclick="scrollToTop()">
              <i class="fa-solid fa-arrow-up"></i>
             </button>
-        </div>
+    </div>
+
+    <div class="descer">
+            <button id="BotaoDescer" alt="Descer a Pagina" title="Descer a Pagina" onclick="scrollToLinks()">
+            <i class="fa-solid fa-arrow-down"></i>
+            </button>
+    </div>
+
     <article id="article-a">
         <h1> Atalhos CSTI - Templates para Atendimento via Chat</h1>
         <div id="div1">

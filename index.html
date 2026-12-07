@@ -22,8 +22,8 @@
 
     <!-- Versionamento JS e CSS-->
     
-    <link rel="stylesheet" href="index.css?v=0.1.31">
-    <link rel="stylesheet" href="styles.css?v=0.1.31">
+    <link rel="stylesheet" href="index.css?v=0.1.32">
+    <link rel="stylesheet" href="styles.css?v=0.1.32">
 
 </head>
 <body>
@@ -69,7 +69,7 @@
         });
     </script>
 
-    <script type="text/javascript"> //Botão Ver Imagem do Quadro de Avisos
+    <script type="text/javascript"> 
 
         document.addEventListener('DOMContentLoaded', function () {
             var button = document.getElementById('BotaoVoltar');
@@ -86,6 +86,23 @@
                 button.classList.add('hidden');
             }
         });
+
+        document.addEventListener('DOMContentLoaded', function () {
+            var button = document.getElementById('BotaoDescer');
+            button.classList.add('hidden'); // Garantir que o botão comece oculto ao carregar a página
+        });
+
+        document.addEventListener('scroll', function () {
+            var button = document.getElementById('BotaoDescer');
+            var triggerHeight = 250; // Altura em pixels na qual o botão deve aparecer
+
+            if (window.scrollY >= triggerHeight) {
+                button.classList.remove('hidden');
+            } else {
+                button.classList.add('hidden');
+            }
+        });
+
     </script>
 
     <script>
@@ -236,6 +253,12 @@
         <div class="voltar">
             <button id="BotaoVoltar" alt="Voltar ao Topo" title="Voltar ao Topo" onclick="scrollToTop()">
              <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+
+        <div class="descer">
+            <button id="BotaoDescer" alt="Descer a Pagina" title="Descer a Pagina" onclick="scrollToLinks()">
+             <i class="fa-solid fa-arrow-down"></i>
             </button>
         </div>
 
