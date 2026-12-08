@@ -135,6 +135,7 @@ ul.menu-h ul {
 
 .rodape {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-start;
     align-items: flex-start;
     gap: 30px;
@@ -145,16 +146,79 @@ ul.menu-h ul {
     font-family: Courier New, monospace;
 }
 
-#division_1 {
-    width: 180px;
-    min-width: 180px;
-    text-align: left;
-    padding-right: 0;
+@media screen and (max-width: 768px) {
+
+    #div-painel {
+        grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+        gap: 15px;
+    }
+
+}
+
+/* ORGANIZAÇÃO GERAL DOS ATALHOS */
+
+#div-painel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+    gap: 20px 25px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+    padding: 0;
     margin: 0;
 }
 
-#division_1 .container {
+/* Faz os três containers compartilharem a mesma grade */
+
+#div-painel > .container {
+    display: contents;
+}
+
+/* Remove quebras de linha entre os containers */
+
+#div-painel > br {
+    display: none;
+}
+
+/* Mantém o marcador de rolagem */
+
+#div-painel #scroll_links {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+/* Configuração das colunas */
+
+#div-painel ul.links {
     width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configuração dos botões */
+
+#div-painel #botao_links {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 30px;
+    box-sizing: border-box;
+    white-space: normal;
+    text-align: left;
+}
+
+#division_1 {
+    width: 180px;
+    min-width: 180px;
+    flex-shrink: 0;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+#division_1 .container {
     justify-content: flex-start;
 }
 
@@ -163,12 +227,22 @@ ul.menu-h ul {
     margin: 0;
 }
 
+#division_1 ul.links {
+    width: 100%;
+    margin: 0;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
 #division_2 {
-    width: clamp(100px, 50%, 1200px); /*Para definir a responsividade do texto.*/
-    padding-left: 0px;
+    width: auto;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
     position: relative;
-    margin-left: 0px;
-    display: inline-table;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
 }
 
 #tb_rodape {
@@ -329,3 +403,4 @@ footer {
     margin-left: 0px;
     display: inline-table;
 }
+

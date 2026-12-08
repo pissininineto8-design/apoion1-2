@@ -74,7 +74,7 @@ const rodape=
     "<ul>"+
         "<div align='center' id='lista_filtro_links'>"+
             "<span id='mostrar_links'></span><span id='mais_links'>"+
-"<div style='max-width: 1765px; width: 100%; margin: 0 auto; text-align: left; padding-top: 30px;>"+
+"<div style='max-width: 1765px; width: 100%; margin: 0 auto; text-align: left; padding-top: 30px;'>"+
 "<div id='div-painel'><br>"+
     "<div class='container'><p id='scroll_links'></p>"+
            "<ul class='links'>"+
@@ -131,7 +131,7 @@ const rodape=
                 "<li><a href='https://www.trt9.jus.br/transparencia/' target='_blank'> <button id='botao_links'>Portal Transpar&#234;ncia</button></a><!-- Atalhos Site TRT9 --><!-- Transparencia --></li>" +
                 "<li><a href='https://www.trt9.jus.br/portal/' target='_blank'> <button id='botao_links'>Site do TRT9</button></a><!-- Atalhos Site TRT9 --></li>" +
                 "<li><a href='https://www.trt9.jus.br/portal/noticias.xhtml' target='_blank'> <button id='botao_links'>&Uacute;ltimas Not&iacute;cias</button></a><!-- Atalhos Site TRT9 --></li>" +
-                "<li><a href='https://www.trt9.jus.br/portal/contato.xhtml' target='_blank'> <button id='botao_links'>Unidades do TRT9</button></a><!-- Atalhos Site TRT9 --></li>"+
+                "<li><a href='https://www.trt9.jus.br/portal/contato.xhtml' target='_blank'> <button id='botao_links'>Unidades do TRT9</button></a><!-- Atalhos Site TRT9 --></li><br>"+
             "</ul>"+
             "<ul class='links'>"+
                 "<li><h4 style='color: white;'>Consulta de Lota&ccedil;&otilde;es</h4><br>"+
