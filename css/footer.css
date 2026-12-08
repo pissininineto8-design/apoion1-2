@@ -237,6 +237,45 @@ footer {
     display: inline-table;
 }
 
+#box_footer_apoion1 {
+    width: 160px;
+    height: 100px;
+    margin-right: 5px;
+    background-color: white;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+#box_footer_apoion1:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
+}
+
+#box_footer_apoion2 {
+    width: 160px;
+    height: 100px;
+    background-color: white;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+#box_footer_apoion2:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
+}
+
 #boxa1:hover {
     -webkit-transform: scale(1.025);
     -ms-transform: scale(1.025);

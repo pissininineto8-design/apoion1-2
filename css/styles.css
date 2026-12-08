@@ -1046,17 +1046,15 @@ display: none;
     border-radius: 8px;
     display: flex;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: background-color 0.3s, transform 0.3s; /* Transição suave para hover */
 }
 
 .lista_atalho_windows li:hover {
     background-color: #e0e0e0;
-    transform: translateY(-5px); /* Levanta o item ao passar o mouse */
  }
 
 .lista_atalho_windows li::before {
     color: #3498db;
-    font-size: 1.5em;
+    font-size: 1.0em;
     margin-right: 15px; /* Espaçamento entre ícone e texto */
 }
 
@@ -1067,7 +1065,7 @@ display: none;
 }
 
 .lista_atalho_windows li:hover h3 {
-    font-size: 1.1em;
+    font-size: 0.9em;
     color: BLACK;
 }
 
@@ -1077,9 +1075,13 @@ display: none;
 }
 
 .lista_atalho_windows li:hover p {
-    font-size: 1.1em;
+    font-size: 1.0em;
     color: #4a4a4a;
     cursor: default;
+}
+
+.lista_atalho_windows li:hover a {
+    color: #0000EE !important;
 }
 
 .menu-container {

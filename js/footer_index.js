@@ -56,8 +56,8 @@ const rodape=
        "</table>"+
     "</div>" +
 "<div id='division_2' class='bannern1'>"+
-"<a href='Paginas/paginan1.html'><img id='boxa1' style='border-radius: 5px; border-style: solid;' src='Imagens/apoion1.png' alt='N1' title='Acessar a P gina de Orienta  es N1' width='160' height='100'></a>"+
-"<a href='Paginas/paginan2.html'><img id='boxa2' style='border-radius: 5px; border-style: solid;' src='Imagens/apoion2.png' alt='N2' title='Acessar a P gina de Orienta  es N2' width='160' height='100'></a>"+
+"<a href='Paginas/paginan1.html'><img id='box_footer_apoion1' style='border-radius: 5px; border-style: solid;' src='Imagens/apoion1.png' alt='N1'></a>"+
+"<a href='Paginas/paginan2.html'><img id='box_footer_apoion2' style='border-radius: 5px; border-style: solid;' src='Imagens/apoion2.png' alt='N2'></a>"+
 "</div>" +
 "</div>"+
 "<div style='padding-left: 25px;'><h3 style='color: white;'>Filtro de Links</h3><br>"+
@@ -311,7 +311,7 @@ const rodape=
     "<br><br>"+
 "</div>" +
 "</div>" +
-"<p id='versao'>Vers&atilde;o 0.1.32</p>"+
+"<p id='versao'>Vers&atilde;o 0.1.33</p>"+
 "</article>"+
 "</footer>"
 foot.innerHTML+=rodape

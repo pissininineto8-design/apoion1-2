@@ -107,14 +107,13 @@ ul.menu li {
 }
 
 ul.menu #img_1 {
-float: right;
+    float: right;
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
 ul.menu #img_1:hover {
-float: right;
-        -webkit-transform: scale(1.05);
-        -ms-transform: scale(1.05);
-        transform: scale(1.05);
+    transform: scale(1.08);
+    filter: brightness(1.05);
 }
 
 ul.menu li a.hover {
@@ -242,7 +241,7 @@ ul.menu li.menu_6:hover {
 }
 
 .menu a#a_menu_6:hover {
-    color: black;
+    color: black !important;
 }
 
 ul.menu li.menu_6::after {
