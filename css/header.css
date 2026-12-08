@@ -36,7 +36,7 @@ ul.menu li.icon {
 		display: none;
 	}
 	ul.menu li.icon {
-		float: right;
+		/*float: right;*/
 		display: inline-block;
 	}
 	ul.menu.responsive li.icon {
@@ -120,9 +120,12 @@ ul.menu li a.hover {
     border-radius: 5px;
 }
 
+/*
 ul.menu li.menu_1:hover {
-    /*background-color: #104E8B;*/
-}
+    background-color: #104E8B;
+} 
+*/
+
 
 ul.menu li.menu_1::after {
     content: '';
@@ -143,9 +146,9 @@ ul.menu li.menu_1:hover::after {
     transform-origin: bottom left;
 }
 
-ul.menu li.menu_2:hover {
-    /*background-color: #104E8B;*/
-}
+/*ul.menu li.menu_2:hover {
+    background-color: #104E8B;
+}*/
 
 ul.menu li.menu_2::after {
     content: '';
@@ -166,9 +169,9 @@ ul.menu li.menu_2:hover::after {
     transform-origin: bottom left;
 }
 
-ul.menu li.menu_3:hover {
-    /*background-color: #104E8B;*/
-}
+/*ul.menu li.menu_3:hover {
+    background-color: #104E8B;
+}*/
 
 ul.menu li.menu_3::after {
     content: '';
@@ -189,9 +192,9 @@ ul.menu li.menu_3:hover::after {
     transform-origin: bottom left;
 }
 
-ul.menu li.menu_4:hover {
-    /*background-color: #104E8B;*/
-}
+/*ul.menu li.menu_4:hover {
+    background-color: #104E8B;
+}*/
 
 ul.menu li.menu_4::after {
     content: '';
@@ -210,10 +213,6 @@ ul.menu li.menu_4::after {
 ul.menu li.menu_4:hover::after {
     transform: scaleX(1);
     transform-origin: bottom left;
-}
-
-ul.menu li.menu_5:hover {
-    /*background-color: #104E8B;*/
 }
 
 ul.menu li.menu_5::after {
@@ -261,10 +260,6 @@ ul.menu li.menu_6::after {
 ul.menu li.menu_6:hover::after {
     transform: scaleX(1);
     transform-origin: bottom left;
-}
-
-ul.menu li.menu_7:hover {
-    /*background-color: #104E8B;*/
 }
 
 ul.menu li.menu_7::after {

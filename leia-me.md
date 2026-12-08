@@ -2,7 +2,7 @@
 
 # Autor: Paulo R. S. Pissinini Neto                                   
                                                                      
-# Atualização mais recente: 08 de Dezembro de 2026 - Versão 0.1.33
+# Atualização mais recente: 08 de Dezembro de 2026 - Versão 0.1.34
 
 ## Índice
 

@@ -48,19 +48,20 @@ const rodape=
   "<article id='article-footer'>"+
   "<div class='rodape'>"+
   "<div id='division_1' style='background-color:rgb(37, 37, 39)'>"+
-       "<table id='tb_rodape'>"+
-         "<tr><td colspan='2' style='color:WHITE; border: none;'> <font size='4' style='font-family: Courier New, monospace;'><b>Lista de Contatos</b></font> </td></tr><br>"+
-         "<tr><td> </td></tr>"+
-         "<tr><td style='color:WHITE; border: none;'> <b style='font-family: Courier New, monospace;'><a id='a_contatos_footer' href='ramais.html'>Página de Contatos</a> </td></tr>" +
-         "<tr><td style='color:WHITE; border: none;'> <b style='font-family: Courier New, monospace;'><a id='a_contatos_footer' href='http://10.101.8.40/' target='blank'>Lista Ramais do TRT</a> </td></tr>" +
-       "</table>"+
+       "<div class='container'>" +
+            "<ul class='links'>"+
+                 "<li><h4 style='color: white;'>Lista de Contatos</h4><br>"+
+                 "<li><a href='ramais.html'> <button id='botao_links'>Página de Contatos</button></a>" +
+                 "<li><a href='http://10.101.8.40/' target='_blank'> <button id='botao_links'>Lista Ramais do TRT</button></a>" +
+            "</ul>"+ 
+        "</div>" +
     "</div>" +
 "<div id='division_2' class='bannern1'>"+
 "<a href='paginan1.html'><img id='box_footer_apoion1' style='border-radius: 5px; border-style: solid;' src='../Imagens/apoion1.png' alt='N1'></a>"+
 "<a href='paginan2.html'><img id='box_footer_apoion2' style='border-radius: 5px; border-style: solid;' src='../Imagens/apoion2.png' alt='N2'></a>"+
 "</div>" +
 "</div>"+
-"<div style='padding-left: 25px;'><h3 style='color: white;'>Filtro de Links</h3><br>"+
+"<div align='center'><h3 style='color: white; font-family: Courier New, monospace; padding-right: 120px;'>FILTRO DE LINKS</h3><br>"+
 "<font> <input type='search' id='pesquisa_links' placeholder='Digite para buscar...' oninput='limpar_links()' style='width: 200px;'> </font> "+
 "<button type='button' id='botao1' onclick='filtrar_links(), leiaMais_links()'>Filtrar</button> </div>"+
 
@@ -311,7 +312,7 @@ const rodape=
     "<br><br>"+
 "</div>" +
 "</div>" +
-"<p id='versao'>Vers&atilde;o 0.1.33</p>"+
+"<p id='versao'>Vers&atilde;o 0.1.34</p>"+
 "</article>"+
 "</footer>"
 foot.innerHTML+=rodape
