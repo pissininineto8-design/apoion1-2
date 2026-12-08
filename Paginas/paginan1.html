@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../css/index.css">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/paginan1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="../css/popup_duvidas.css">
     <script src="../js/script4.js"></script>
     <script src="../js/script_paginasn1-2.js"></script>
@@ -90,225 +91,231 @@
     </script>
 
     <article id="article-paginan1">
-        <br>
-
         <div class="voltar">
             <button id="BotaoVoltar" alt="Voltar ao Topo" title="Voltar ao Topo" onclick="scrollToTop()">
-             <i class="fa-solid fa-arrow-up"></i>
+                <i class="fa-solid fa-arrow-up"></i>
             </button>
         </div>
 
         <div class="descer">
             <button id="BotaoDescer" alt="Descer a Pagina" title="Descer a Pagina" onclick="scrollToLinks()">
-            <i class="fa-solid fa-arrow-down"></i>
+                <i class="fa-solid fa-arrow-down"></i>
             </button>
         </div>
 
-        <div id="container">
-            <h2> <font size="4" style="font-family: Courier New, monospace"> INFORMAÇÕES, ATALHOS E ORIENTAÇÕES DE APOIO VOLTADAS AO N1.</font></h2><br>
+        <main class="n1-dashboard">
+            <header class="n1-intro">
+                <h1>Apoio N1</h1>
+                <p>Central de ferramentas, consultas, procedimentos e orientações para a equipe da Central de Serviços de TI.</p>
+            </header>
 
-            <style>
-                body {
-                    font-family: Arial, sans-serif;
-                    background-color: #f2f2f2;
-                }
+            <div class="n1-columns">
+                <!-- COLUNA PRINCIPAL: FERRAMENTAS E CONSULTAS -->
+                <div class="n1-column">
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Ferramentas de trabalho</h2>
+                        <div class="n1-shortcut-grid">
+                            <a class="n1-shortcut" href="https://powerbi.trt9.jus.br/paineis/powerbi/TIC/SCAM/SAINF%20-%20Estoque" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-boxes-stacked n1-card-icon" aria-hidden="true"></i>
+                                <span>Controle de estoque (SAINF)</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://layer8.trt9.jus.br/removermfavpn" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-layer-group n1-card-icon" aria-hidden="true"></i>
+                                <span>Layer8</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://powerbi.trt9.jus.br/paineis/powerbi/TIC/SCAM/Monitoramento" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-chart-column n1-card-icon" aria-hidden="true"></i>
+                                <span>Power BI</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://trt9-techcom.treetools.com.br/sb3/pages/inicio.zul" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-comments n1-card-icon" aria-hidden="true"></i>
+                                <span>ChatBot da CSTI</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://www.trt9.jus.br/cswiki/index.php/P%C3%A1gina_principal" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-book-open n1-card-icon" aria-hidden="true"></i>
+                                <span>CSWiki</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://csti.trt9.jus.br/assystweb" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-headset n1-card-icon" aria-hidden="true"></i>
+                                <span>Assyst</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://chatgpt.com/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-robot n1-card-icon" aria-hidden="true"></i>
+                                <span>ChatGPT</span>
+                            </a>
+                        </div>
+                    </section>
 
-                .box1 {
-                    width: clamp(100px, 50%, 340px); /*Para definir a responsividade do texto.*/
-                    margin-left: 0px;
-                    margin-right: 20px;
-                    display: inline-table;
-                }
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Consultas de dados</h2>
+                        <div class="n1-shortcut-grid">
+                            <a class="n1-shortcut" href="https://intranet.trt9.jus.br/intranet2/f?p=154:18:300768478516057:::::" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-building n1-card-icon" aria-hidden="true"></i>
+                                <span>Administrativo / CMDB</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://web01/gertoken/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-key n1-card-icon" aria-hidden="true"></i>
+                                <span>Gerenciamento de tokens</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://intranet.trt9.jus.br/intranet2/f?p=225:3:207639063515661:::3::" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-circle-pause n1-card-icon" aria-hidden="true"></i>
+                                <span>Suspensão de chamados</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://intranet.trt9.jus.br/intranet2/f?p=285:379:201832757970539:::::" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-phone n1-card-icon" aria-hidden="true"></i>
+                                <span>Telefones e ramais</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://intranet.trt9.jus.br/intranet2/f?p=10285:5:112883424524121:::::" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-users n1-card-icon" aria-hidden="true"></i>
+                                <span>Servidores e magistrados</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://intranet.trt9.jus.br/intranet2/f?p=10285:4:112883424524121:::::" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-building-user n1-card-icon" aria-hidden="true"></i>
+                                <span>Unidades</span>
+                            </a>
+                        </div>
+                    </section>
 
-                #boxa1:hover {
-                    -webkit-transform: scale(1.025);
-                    -ms-transform: scale(1.025);
-                    transform: scale(1.025);
-                }
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Consulta de informações</h2>
+                        <div class="n1-shortcut-grid">
+                            <a class="n1-shortcut" href="https://www.trt9.jus.br/pautaeletronica/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-calendar-days n1-card-icon" aria-hidden="true"></i>
+                                <span>Pauta Eletrônica</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://www.trt9.jus.br/pautaeletronica/pautaSessao.xhtml" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-gavel n1-card-icon" aria-hidden="true"></i>
+                                <span>Pauta de Sessões</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://www.trt9.jus.br/portal/balcaoVirtual.xhtml" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-laptop n1-card-icon" aria-hidden="true"></i>
+                                <span>Balcão Virtual</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://www.trt9.jus.br/portal/paginaDownload.xhtml?id=1261" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-file-circle-check n1-card-icon" aria-hidden="true"></i>
+                                <span>Certidões de indisponibilidade</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://pje-treinamento.trt9.jus.br/trt/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-graduation-cap n1-card-icon" aria-hidden="true"></i>
+                                <span>PJe Treinamento</span>
+                            </a>
+                            <a class="n1-shortcut" href="https://pje.trt9.jus.br/consultaprocessual/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-magnifying-glass n1-card-icon" aria-hidden="true"></i>
+                                <span>Consulta Processual PJe</span>
+                            </a>
+                        </div>
+                    </section>
 
-                .box2 {
-                    width: clamp(100px, 50%, 340px); /*Para definir a responsividade do texto.*/
-                    margin-left: 0px;
-                    margin-right: -20px;
-                    display: inline-table;
-                }
-
-                #boxa2:hover {
-                    -webkit-transform: scale(1.025);
-                    -ms-transform: scale(1.025);
-                    transform: scale(1.025);
-                }
-
-                #divisao_1 {
-                    width: clamp(100px, 50%, 800px); /*Para definir a responsividade do texto.*/
-                    margin: 0px 30px 0px 30px;
-                    display: inline-table;
-                    padding-right: 0px;
-                }
-
-                #divisao_2 {
-                    width: clamp(100px, 50%, 800px); /*Para definir a responsividade do texto.*/
-                    margin: 0px 30px 0px 30px;
-                    display: inline-table;
-                }
-
-                #divisao_3 {
-                    width: 60%;
-                }
-            </style>
-
-            <div id="divisao_1">
-
-                <h2> <font size="4" style="font-family: Courier New, monospace"> ACESSO RÁPIDO - N1</font></h2><br>
-                <p align="left">
-                    <a href='https://powerbi.trt9.jus.br/paineis/powerbi/TIC/SCAM/SAINF%20-%20Estoque' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/sainf.png' alt='SAINF' title='Acessar o Controle de Estoque da SAINF' width='500' height='100'></a>
-                    <a href='https://layer8.trt9.jus.br/removermfavpn' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/layer8.png' alt='LAYER 8' title='Acesso ao LAYER 8' width='208' height='100'></a>
-                    <a href='https://powerbi.trt9.jus.br/paineis/powerbi/TIC/SCAM/Monitoramento' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pbi.png' alt='Power BI' title='Acesso ao Power BI TRT9' width='100' height='100'></a>
-                    <a href='https://trt9-techcom.treetools.com.br/sb3/pages/inicio.zul' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/chat.png' alt='Chat' title='Acessar o Chat da CSTI' width='100' height='100'></a>
-                    <a href='https://www.trt9.jus.br/cswiki/index.php/P%C3%A1gina_principal' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/cswiki.png' alt='CSWIKI' title='Acesso a Página CSWIKI' width='100' height='100'></a>
-                    <a href='https://csti.trt9.jus.br/assystweb' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/assyst.png' alt='Assyst' title='Acesso ao Assyst' width='200' height='100'></a>
-                    <a href='https://chatgpt.com/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/chatgpt.jpg' alt='ChatGPT' title='Acesso ao ChatGPT' width='172' height='100'></a>
-                </p><br><br><br>
-
-                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> ACESSO RÁPIDO - LINKS DE CONSULTA DE DADOS </font></h2><br>
-                <p align="left">
-                    <a href='https://intranet.trt9.jus.br/intranet2/f?p=154:18:300768478516057:::::' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/adm.png' alt='SMP e CMDB' title='Acesso ao SMP e CMDB' width='200' height='100'></a>
-                    <a href='https://web01/gertoken/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/gertoken.png' alt='Gertoken' title='Acesso ao Gerenciamento de Token' width='200' height='100'></a>
-                    <a href='https://intranet.trt9.jus.br/intranet2/f?p=225:3:207639063515661:::3::' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/suspencao.png' alt='Suspensão Intranet' title='Acesso a Página de Suspensão' width='285' height='100'></a>
-                    <a href='https://intranet.trt9.jus.br/intranet2/f?p=285:379:201832757970539:::::' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/telefones.png' alt='Contatos' title='Consulta a Contatos de Unidades e Servidores' width='200' height='100'></a>
-                    <a href='https://intranet.trt9.jus.br/intranet2/f?p=10285:5:112883424524121:::::' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/ramais_servidores.png' alt='Ramais de Servidores' title='Consulta a Ramais de Servidores' width='270' height='100'></a>
-                    <a href='https://intranet.trt9.jus.br/intranet2/f?p=10285:4:112883424524121:::::' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/ramais_unidades.png' alt='Ramais de Unidades' title='Consulta a Ramais de Unidades' width='215' height='100'></a>
-                </p>
-                <br><br><br>
-
-                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;"> ACESSO RÁPIDO - LINKS DE CONSULTA DE INFORMAÇÕES </font></h2><br>
-                <p align="left">
-                    <a href='https://www.trt9.jus.br/pautaeletronica/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pauta_eletronica.png' alt='Pauta Eletrônica' title='Acesso a Pauta Eletrônica' width='200' height='100'></a>
-                    <a href='https://www.trt9.jus.br/pautaeletronica/pautaSessao.xhtml' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pauta_sessoes.png' alt='Pauta de Sessões' title='Acesso a Pauta de Sessões' width='200' height='100'></a>
-                    <a href='https://www.trt9.jus.br/portal/balcaoVirtual.xhtml' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/balcao.png' alt='Balcão Virtual do TRT9' title='Acesso ao Balcão Virtual' width='280' height='100'></a>
-                    <a href='https://www.trt9.jus.br/portal/paginaDownload.xhtml?id=1261' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pje.png' alt='PJe Indisponibilidade' title='Consulta Certidões de Indisponibilidade' width='160' height='100'></a>
-                    <a href='https://pje-treinamento.trt9.jus.br/trt/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pjetreinamento.png' alt='PJe Treinamento' title='Acesso ao PJe Treinamento' width='260' height='100'></a>
-                    <a href='https://pje.trt9.jus.br/consultaprocessual/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/pjeconsulta.png' alt='PJe Consulta Processual' title='Acesso a Consulta Processual PJe' width='260' height='100'></a>
-                </p>
-                <br><br>
-
-                <h2> <font size="4" style="font-family: Courier New, monospace"> DÚVIDAS - PLATAFORMA GOOGLE WORKSPACE</font></h2><br>
-                <p align="left">
-                    <a href='https://aprendizagem.rw3tecnologia.com/' target="_blank"><img id="boxa1" style='border-radius: 5px; border-style: solid;' src='../Imagens/rw3.png' alt='RW3' title='Aprendizagem RW3' width='500' height='80'></a>
-                </p><br><br><br>
-            </div>
-            <div id="divisao_2">
-
-                <h2 style='color: black;'><font size="4" style="font-family: Courier New, monospace;">PÁGINAS INTERNAS MAIS UTILIZADAS </font></h2><br>
-                <div style="padding-left: 10px;">
-                    <div class='container_index'>
-                        <ul align="left" class="styled-list" style="padding-left: 0px;">
-                            <li>
-                                <h3><a href='redirecionamento.html'>Redirecionamento</a></h3>
-                                <p>&nbsp;"Planilha de redirecionamento".</p>
-                            </li>
-                            <li>
-                                <h3><a href='procedimentos.html'>Procedimentos</a></h3>
-                                <p>&nbsp;"Procedimentos CSWIKI mais utilizados".</p>
-                            </li>
-                            <li>
-                                <h3><a href='sistemas.html'>Sistemas</a></h3>
-                                <p>&nbsp;"Informações sobre Sistemas do TRT9 e Convênios".</p>
-                            </li>
-                            <li>
-                                <h3><a href='tokens.html'>Tokens</a></h3>
-                                <p>&nbsp;"Imagens e informações sobre tokens".</p>
-                            </li>
-                            <li>
-                                <h3><a href='atalhos2.html'>Templates N1</a></h3>
-                                <p>&nbsp;"Modelos para uso no email ou chat interno".</p>
-                            </li>
-                            <li>
-                                <h3><a href='atalhos_chat.html'>Templates Chat</a></h3>
-                                <p>&nbsp;"Modelos para uso no chat".</p>
-                            </li>
-                            <li>
-                                <h3><a href='glossario.html'>Glossário</a></h3>
-                                <p>&nbsp;"Lista de termos jurídicos".</p>
-                            </li>
-                        </ul>
-                    </div>
-                </div><br><br>
-
-                <h2><font size="4" style="font-family: Courier New, monospace"> ATALHOS EM GERAL </font></h2><br>
-                
-                <div id="div_atalhos_paginan1" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
-                    <h4><button onclick="lerMais_ramais_2(), lerMais_ramais_2a()" id="btLeiaMais_ramais_2"><span id="imagem_ramais_2"></span> <b style="font-family: Courier New, monospace;">PROCEDIMENTOS EM PDF</b></button></h4>
-                    <span id="mostrar_mais_ramais_2"></span><span id="maiss_ramais_2">
-                        <br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="../Documentos/CT_17_11_41_PJE Pré-Requisitos para Utilização.pdf" target="_blank">PJe - Pré-Requisitos para Utilização</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="../Documentos/2FA.pdf" target="_blank">Tutorial de Configuração do 2FA</a></font></p><br>
-                    </span>
-                </div><br><br>
-                <div id="div_atalhos_paginan1" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
-                    <h4><button onclick="lerMais_ramais_3(), lerMais_ramais_3a()" id="btLeiaMais_ramais_3"><span id="imagem_ramais_3"></span> <b style="font-family: Courier New, monospace;">PROCEDIMENTOS DESTACADOS</b></button></h4>
-                    <span id="mostrar_mais_ramais_3"></span><span id="maiss_ramais_3">
-                        <br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://www.trt9.jus.br/portal/pagina.xhtml?secao=81&pagina=INICIAL" target="_blank">PJe Mídias Desktop - Cadastro, Acesso e Como Usar</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://www.trt9.jus.br/portal/pagina.xhtml?secao=39&pagina=Pje" target="_blank">PJe - Orientações Gerais</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Solicitar_habilita%C3%A7%C3%A3o" target="_blank">Habilitar-se como Advogado em um Processo</a></font></p><br>
-                    </span>
-                </div><br><br>
-                <div id="div_atalhos_paginan1" style='background-color: #252527; padding: 10px; border-radius: 10px;'>
-                    <h4><button onclick="lerMais_ramais_4(), lerMais_ramais_4a()" id="btLeiaMais_ramais_4"><span id="imagem_ramais_4"></span> <b style="font-family: Courier New, monospace;">MANUAIS E PROCEDIMENTOS DO MANUAL DO PJE</b></button></h4>
-                    <span id="mostrar_mais_ramais_4"></span><span id="maiss_ramais_4">
-                        <br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/AUD_4.0" target="_blank">Manual do AUD4</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Manual_Advogado" target="_blank">Manual do PJe - Advogado</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_Central_de_Mandados_-_Oficial_de_Justi%C3%A7a" target="_blank">Manual do PJe - Oficial de Justiça</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Manual_do_perito_-_Perfil:perito" target="_blank">Manual do PJe - Perito</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_1%C2%BA_Grau" target="_blank">Manual do PJe - 1º Grau</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_2%C2%BA_Grau" target="_blank">Manual do PJe - 2º Grau</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Manual_do_e-Carta" target="_blank">Manual do e-Carta</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Pareamento_PJe" target="_blank">Manual do PJe - Pareamento JTe</a></font></p><br>
-                        <p><font size="3"><a id="a_templatesn1" style="font-family: Lucida Bright" href="https://pje.csjt.jus.br/manual/index.php/Token_PJe" target="_blank">Manual do PJe - Assinatura JTe (Token PJe)</a></font></p><br>
-                    </span>
-                </div><br><br><br>
-
-                    <h2><font size="4" style="font-family: Courier New, monospace"> PLANILHAS EXCEL </font></h2><br>
-                    <div style="padding-left: 10px;">
-                        <article id="article-planilhasn1">
-                            <div id="div_planilhasn1">
-                                <table id="tabela_planilhas_paginan1">
-                                    <tr>
-                                        <td align="left" style="border: none;">
-                                            <a href="https://docs.google.com/spreadsheets/d/177A-isBNle3KCjzltfI9U5B8Zwb7KG1dPMJtyzWX640/edit#gid=1680740765" target="_blank">
-                                                <button id="button-2a">
-                                                    <img src="../Imagens/excel.png" alt="Planilha Excel" /><b style="font-family: Arial, Helvetica, sans-serif">&nbsp;Planilha de Softwares Homologados</b>
-                                                </button>
-                                            </a>
-                                        </td>
-                                        <td align="left" style="border: none;">
-                                            <a href="https://docs.google.com/spreadsheets/d/1HfCu5EXuvCQSOuCFj785WCsl3jzJcFNXoetlleDq0Iw/edit?gid=0#gid=0" target="_blank">
-                                                <button id="button-2a">
-                                                    <img src="../Imagens/excel.png" alt="Planilha Excel" /><b style="font-family: Arial, Helvetica, sans-serif">&nbsp;Planilha de Acompanhamentos Urgentes</b>
-                                                </button>
-                                            </a>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </div>
-                        </article>
-                    </div>
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Capacitação e aprendizagem</h2>
+                        <div class="n1-shortcut-grid">
+                            <a class="n1-shortcut" href="https://aprendizagem.rw3tecnologia.com/" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-chalkboard-user n1-card-icon" aria-hidden="true"></i>
+                                <span>Google Workspace — RW3</span>
+                            </a>
+                        </div>
+                    </section>
                 </div>
 
-            </div><br><br><br>
+                <!-- COLUNA DE APOIO: PÁGINAS, PROCEDIMENTOS E PLANILHAS -->
+                <aside class="n1-column">
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Páginas internas</h2>
+                        <div class="n1-internal-links">
+                            <a class="n1-internal-link" href="redirecionamento.html">
+                                <strong>Redirecionamento</strong>
+                                <span>Planilha de redirecionamento.</span>
+                            </a>
+                            <a class="n1-internal-link" href="procedimentos.html">
+                                <strong>Procedimentos</strong>
+                                <span>Procedimentos CSWiki mais utilizados.</span>
+                            </a>
+                            <a class="n1-internal-link" href="sistemas.html">
+                                <strong>Sistemas</strong>
+                                <span>Informações sobre sistemas do TRT9 e convênios.</span>
+                            </a>
+                            <a class="n1-internal-link" href="tokens.html">
+                                <strong>Tokens</strong>
+                                <span>Imagens e informações sobre tokens.</span>
+                            </a>
+                            <a class="n1-internal-link" href="atalhos2.html">
+                                <strong>Templates N1</strong>
+                                <span>Modelos para e-mail ou chat interno.</span>
+                            </a>
+                            <a class="n1-internal-link" href="atalhos_chat.html">
+                                <strong>Templates Chat</strong>
+                                <span>Modelos para utilização no chat.</span>
+                            </a>
+                            <a class="n1-internal-link" href="glossario.html">
+                                <strong>Glossário</strong>
+                                <span>Lista de termos jurídicos.</span>
+                            </a>
+                        </div>
+                    </section>
+
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Procedimentos e manuais</h2>
+
+                        <div class="n1-accordion" id="div_atalhos_paginan1">
+                            <h4><button onclick="lerMais_ramais_2(), lerMais_ramais_2a()" id="btLeiaMais_ramais_2"><span id="imagem_ramais_2"></span> <b>PROCEDIMENTOS EM PDF</b></button></h4>
+                            <span id="mostrar_mais_ramais_2"></span><span id="maiss_ramais_2">
+                                <p><a id="a_templatesn1" href="../Documentos/CT_17_11_41_PJE Pré-Requisitos para Utilização.pdf" target="_blank">PJe - Pré-Requisitos para Utilização</a></p>
+                                <p><a id="a_templatesn1" href="../Documentos/2FA.pdf" target="_blank">Tutorial de Configuração do 2FA</a></p>
+                            </span>
+                        </div>
+
+                        <div class="n1-accordion" id="div_atalhos_paginan1">
+                            <h4><button onclick="lerMais_ramais_3(), lerMais_ramais_3a()" id="btLeiaMais_ramais_3"><span id="imagem_ramais_3"></span> <b>PROCEDIMENTOS DESTACADOS</b></button></h4>
+                            <span id="mostrar_mais_ramais_3"></span><span id="maiss_ramais_3">
+                                <p><a id="a_templatesn1" href="https://www.trt9.jus.br/portal/pagina.xhtml?secao=81&pagina=INICIAL" target="_blank">PJe Mídias Desktop - Cadastro, Acesso e Como Usar</a></p>
+                                <p><a id="a_templatesn1" href="https://www.trt9.jus.br/portal/pagina.xhtml?secao=39&pagina=Pje" target="_blank">PJe - Orientações Gerais</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Solicitar_habilita%C3%A7%C3%A3o" target="_blank">Habilitar-se como Advogado em um Processo</a></p>
+                            </span>
+                        </div>
+
+                        <div class="n1-accordion" id="div_atalhos_paginan1">
+                            <h4><button onclick="lerMais_ramais_4(), lerMais_ramais_4a()" id="btLeiaMais_ramais_4"><span id="imagem_ramais_4"></span> <b>MANUAIS DO PJE</b></button></h4>
+                            <span id="mostrar_mais_ramais_4"></span><span id="maiss_ramais_4">
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/AUD_4.0" target="_blank">Manual do AUD4</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Manual_Advogado" target="_blank">Manual do PJe - Advogado</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_Central_de_Mandados_-_Oficial_de_Justi%C3%A7a" target="_blank">Manual do PJe - Oficial de Justiça</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Manual_do_perito_-_Perfil:perito" target="_blank">Manual do PJe - Perito</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_1%C2%BA_Grau" target="_blank">Manual do PJe - 1º Grau</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/PJe_2.0_-_2%C2%BA_Grau" target="_blank">Manual do PJe - 2º Grau</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Manual_do_e-Carta" target="_blank">Manual do e-Carta</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Pareamento_PJe" target="_blank">Manual do PJe - Pareamento JTe</a></p>
+                                <p><a id="a_templatesn1" href="https://pje.csjt.jus.br/manual/index.php/Token_PJe" target="_blank">Manual do PJe - Assinatura JTe (Token PJe)</a></p>
+                            </span>
+                        </div>
+                    </section>
+
+                    <section class="n1-section">
+                        <h2 class="n1-section-title">Planilhas</h2>
+                        <div class="n1-spreadsheet-list">
+                            <a href="https://docs.google.com/spreadsheets/d/177A-isBNle3KCjzltfI9U5B8Zwb7KG1dPMJtyzWX640/edit#gid=1680740765" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-file-excel n1-sheet-icon" aria-hidden="true"></i>
+                                <span>Planilha de Softwares Homologados</span>
+                            </a>
+                            <a href="https://docs.google.com/spreadsheets/d/1HfCu5EXuvCQSOuCFj785WCsl3jzJcFNXoetlleDq0Iw/edit?gid=0#gid=0" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-file-excel n1-sheet-icon" aria-hidden="true"></i>
+                                <span>Planilha de Acompanhamentos Urgentes</span>
+                            </a>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+        </main>
 
             <div id="container">
 
                 <div id="divisao_3">
-                    <h2 id="informacoes_adversas" class="destacar2"> <font size="4" style="font-family: Courier New, monospace">LISTA DE INFORMAÇÕES ADVERSAS</font></h2><br>
-                    <p style="padding-left: 10px;">Dicas, informações e curiosidades sobre situações atendidas pelo N1 da Central de Serviços de TI.</p><br>
+                    <br><br><h2 id="informacoes_adversas" class="destacar2"> <font size="4" style="font-family: Courier New, monospace">LISTA DE INFORMAÇÕES ADVERSAS</font></h2><br>
+                    <p class="n1-info-description">Dicas, informações e curiosidades sobre situações atendidas pelo N1 da Central de Serviços de TI.</p>
                     <div id="div_lista_informacoes">
                         <div align="left" style='background-color: white; border-radius: 10px; width: 96%; margin: 0px;'>
                         <div align="left" id="divFiltro"><br>
                             <p><b><span style="color: #f00;">Atenção!</b></span> Para pesquisa de informações específicas sobre sistemas do TRT9 e convênios, acesse a página de <a id="a_sistemas" href="sistemas.html">Sistemas</a>.</p><br>
-        
+
                             <font> <input type="search" id="pesquisa" placeholder="Digite o termo para pesquisa..." oninput="limpar_filtro()" style="width: 350px;"> </font> 
                             <button type="button" id="botao1" onclick="filtrar_informacoes(), leiaMais()">Filtrar</button><br>
         
