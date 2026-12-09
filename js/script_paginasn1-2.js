@@ -21,18 +21,19 @@ document.getElementById("imagem1").innerHTML = "<img src='../Imagens/baixo2.png'
 }
 }
 
-function lerMais3(){
-var mostrar = document.getElementById("mostrar_mais3");
-var maisTexto = document.getElementById("maiss3");
+function lerMais3() {
+    var painel = document.getElementById("maiss3");
+    var icone = document.getElementById("imagem3");
 
-if(mostrar.style.display === "none"){
-mostrar.style.display = "inline";
-maisTexto.style.display = "none";
-} else {
-mostrar.style.display = "none";
-maisTexto.style.display = "inline";
+    if (painel.style.display === "block") {
+        painel.style.display = "none";
+        icone.innerHTML = "<img src='../Imagens/baixo2.png' width='17'>";
+    } else {
+        painel.style.display = "block";
+        icone.innerHTML = "<img src='../Imagens/cima2.png' width='17'>";
+    }
 }
-}
+
 function lerMais3a(){
 var mostrar = document.getElementById("mostrar_mais3");
 
@@ -138,18 +139,19 @@ document.getElementById("imagem_index_3").innerHTML = "<img src='../Imagens/baix
 
 
 
-function lerMais5(){
-var mostrar = document.getElementById("mostrar_mais5");
-var maisTexto = document.getElementById("maiss5");
+function lerMais5() {
+    var painel = document.getElementById("maiss5");
+    var icone = document.getElementById("imagem5");
 
-if(mostrar.style.display === "none"){
-mostrar.style.display = "inline";
-maisTexto.style.display = "none";
-} else {
-mostrar.style.display = "none";
-maisTexto.style.display = "inline";
+    if (painel.style.display === "block") {
+        painel.style.display = "none";
+        icone.innerHTML = "<img src='../Imagens/baixo2.png' width='17'>";
+    } else {
+        painel.style.display = "block";
+        icone.innerHTML = "<img src='../Imagens/cima2.png' width='17'>";
+    }
 }
-}
+
 function lerMais5a(){
 var mostrar = document.getElementById("mostrar_mais5");
 
@@ -187,68 +189,68 @@ document.getElementById("imagem_ramais_1").innerHTML = "<img src='../Imagens/bai
 }
 }
 
+/* =========================================================
+   CONTROLE DOS MENUS EXPANSÍVEIS - PROCEDIMENTOS
+   ========================================================= */
+
+// FUNÇÃO PRINCIPAL DE EXPANSÃO
+function alternarMenuRamais(numero) {
+
+    const maisTexto = document.getElementById("maiss_ramais_" + numero);
+
+    // Verifica se o conteúdo está fechado
+    const fechado = window.getComputedStyle(maisTexto).display === "none";
+
+    // Abre como bloco ou fecha
+    maisTexto.style.display = fechado ? "block" : "none";
+}
+
+
+// ATUALIZA O ÍCONE DE ABRIR E FECHAR
+function atualizarIconeRamais(numero) {
+
+    const maisTexto = document.getElementById("maiss_ramais_" + numero);
+    const imagem = document.getElementById("imagem_ramais_" + numero);
+
+    const aberto = window.getComputedStyle(maisTexto).display !== "none";
+
+    if (aberto) {
+
+        imagem.innerHTML = "<img src='../Imagens/cima2.png' width='17' style='position: relative; top: 2px;'>";
+
+    } else {
+
+        imagem.innerHTML = "<img src='../Imagens/baixo2.png' width='17' style='position: relative; top: 2px;'>";
+
+    }
+}
+
+
+// PROCEDIMENTOS EM PDF
 function lerMais_ramais_2() {
-var mostrar = document.getElementById("mostrar_mais_ramais_2");
-var maisTexto = document.getElementById("maiss_ramais_2");
+    alternarMenuRamais(2);
+}
 
-if (mostrar.style.display === "none") {
-mostrar.style.display = "inline";
-maisTexto.style.display = "none";
-} else {
-mostrar.style.display = "none";
-maisTexto.style.display = "inline";
-}
-}
 function lerMais_ramais_2a() {
-var mostrar = document.getElementById("mostrar_mais_ramais_2");
-
-if (mostrar.style.display === "none") {
-document.getElementById("imagem_ramais_2").innerHTML = "<img src='../Imagens/cima2.png' width='17' style='position: relative; top: 2px;'>";
-} else {
-document.getElementById("imagem_ramais_2").innerHTML = "<img src='../Imagens/baixo2.png' width='17' style='position: relative; top: 2px;'>";
-}
+    atualizarIconeRamais(2);
 }
 
+
+// PROCEDIMENTOS DESTACADOS
 function lerMais_ramais_3() {
-var mostrar = document.getElementById("mostrar_mais_ramais_3");
-var maisTexto = document.getElementById("maiss_ramais_3");
+    alternarMenuRamais(3);
+}
 
-if (mostrar.style.display === "none") {
-mostrar.style.display = "inline";
-maisTexto.style.display = "none";
-} else {
-mostrar.style.display = "none";
-maisTexto.style.display = "inline";
-}
-}
 function lerMais_ramais_3a() {
-var mostrar = document.getElementById("mostrar_mais_ramais_3");
-
-if (mostrar.style.display === "none") {
-document.getElementById("imagem_ramais_3").innerHTML = "<img src='../Imagens/cima2.png' width='17' style='position: relative; top: 2px;'>";
-} else {
-document.getElementById("imagem_ramais_3").innerHTML = "<img src='../Imagens/baixo2.png' width='17' style='position: relative; top: 2px;'>";
-}
+    atualizarIconeRamais(3);
 }
 
+
+// MANUAIS DO PJE
 function lerMais_ramais_4() {
-var mostrar = document.getElementById("mostrar_mais_ramais_4");
-var maisTexto = document.getElementById("maiss_ramais_4");
+    alternarMenuRamais(4);
+}
 
-if (mostrar.style.display === "none") {
-mostrar.style.display = "inline";
-maisTexto.style.display = "none";
-} else {
-mostrar.style.display = "none";
-maisTexto.style.display = "inline";
-}
-}
 function lerMais_ramais_4a() {
-var mostrar = document.getElementById("mostrar_mais_ramais_4");
-
-if (mostrar.style.display === "none") {
-document.getElementById("imagem_ramais_4").innerHTML = "<img src='../Imagens/cima2.png' width='17' style='position: relative; top: 2px;'>";
-} else {
-document.getElementById("imagem_ramais_4").innerHTML = "<img src='../Imagens/baixo2.png' width='17' style='position: relative; top: 2px;'>";
-}
+    atualizarIconeRamais(4);
 }

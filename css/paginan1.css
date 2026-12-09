@@ -206,56 +206,198 @@
                 line-height: 1.4;
             }
 
-            .n1-accordion {
-                width: 100%;
-                max-width: 320px;
-                box-sizing: border-box;
-                margin: 0 auto 10px;
-                padding: 8px 12px;
-                background: var(--n1-dark);
-                border-radius: 7px;
-            }
 
-            .n1-accordion:last-child { margin-bottom: 0; }
 
-            .n1-accordion h4 { margin: 0; }
+/* =========================================================
+   PROCEDIMENTOS E MANUAIS - MENU EXPANSÍVEL
+   ========================================================= */
 
-            .n1-accordion button {
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                gap: 9px;
-                width: 100%;
-                min-height: 28px;
-                padding: 8px 2px;
-                color: #fff;
-                text-align: center;
-                background: transparent;
-                border: 0;
-                cursor: pointer;
-            }
+/* CONTAINER DE CADA MENU */
+.n1-dashboard .n1-section .n1-accordion {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 14px 0;
+    box-sizing: border-box;
+}
 
-            .n1-accordion button b {
-                color: #fff;
-                font-family: Arial, Helvetica, sans-serif !important;
-                font-size: 13px;
-                letter-spacing: .15px;
-            }
+/* PADRONIZA O H4 */
+.n1-dashboard .n1-section .n1-accordion h4 {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-            .n1-accordion #maiss_ramais_2,
-            .n1-accordion #maiss_ramais_3,
-            .n1-accordion #maiss_ramais_4 {
-                color: #fff;
-            }
+/* BOTÕES */
+.n1-dashboard .n1-section .n1-accordion h4 button {
+    display: grid !important;
 
-            .n1-accordion p { margin: 8px 0; }
+    grid-template-columns: 28px 1fr !important;
+    align-items: center !important;
 
-            .n1-accordion a {
-                color: #fff;
-                font-family: Arial, Helvetica, sans-serif !important;
-                font-size: 13px;
-                line-height: 1.5;
-            }
+    width: 100% !important;
+    min-height: 46px !important;
+    padding: 8px 14px !important;
+
+    box-sizing: border-box !important;
+
+    background: #272727 !important;
+    color: #ffffff !important;
+
+    border: 1px solid #272727 !important;
+    border-radius: 8px !important;
+
+    cursor: pointer;
+    opacity: 1 !important;
+
+    transition: background .2s ease, border-color .2s ease;
+}
+
+/* ÍCONE DO BOTÃO */
+.n1-dashboard .n1-section .n1-accordion
+h4 button span[id^="imagem_ramais_"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+
+    justify-self: center;
+}
+
+/* TEXTO */
+.n1-dashboard .n1-section .n1-accordion
+h4 button b {
+
+    display: block;
+    width: 100%;
+
+    color: #ffffff !important;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* EFEITO DO BOTÃO */
+.n1-dashboard .n1-section .n1-accordion
+h4 button:hover {
+    background: #3b3b3d !important;
+    border-color: #3b3b3d !important;
+}
+
+
+/* =========================================================
+   ÁREA EXPANDIDA DOS PROCEDIMENTOS
+   ========================================================= */
+
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] {
+
+    display: none;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    margin-top: 6px;
+    padding: 8px;
+
+    background: #f4f4f5 !important;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 7px;
+}
+
+/* OCULTA OS ELEMENTOS AUXILIARES ANTIGOS */
+.n1-dashboard .n1-section
+span[id^="mostrar_mais_ramais_"] {
+    display: none !important;
+}
+
+/* PARÁGRAFOS */
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] p {
+
+    margin: 2px 0;
+    padding: 0;
+}
+
+
+/* LINKS DOS PROCEDIMENTOS */
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] a {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 40px;
+    box-sizing: border-box;
+
+    padding: 9px 12px;
+
+    color: #383838 !important;
+    background: transparent !important;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    transition: background .2s ease, color .2s ease;
+}
+
+/* ÍCONE INDICADOR DE LINK */
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] a::after {
+
+    content: "↗";
+
+    flex: 0 0 auto;
+
+    color: #e83d5b;
+    font-size: 17px;
+    font-weight: bold;
+
+    transition: transform .2s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] a:hover {
+
+    background: #e8e8e9 !important;
+    color: #e83d5b !important;
+}
+
+/* ANIMAÇÃO DO INDICADOR */
+.n1-dashboard .n1-section .n1-accordion
+div[id^="maiss_ramais_"] a:hover::after {
+
+    transform: translate(3px, -2px);
+}
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .n1-dashboard .n1-section .n1-accordion {
+        max-width: 100%;
+    }
+
+    .n1-dashboard .n1-section .n1-accordion
+    h4 button b {
+        font-size: 12px;
+    }
+}
 
         .n1-spreadsheet-list { 
             display: grid; 
