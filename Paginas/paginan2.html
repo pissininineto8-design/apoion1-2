@@ -34,6 +34,56 @@
         });
     </script>
 
+    <script>
+// =========================================
+// EXPANDIR / MINIMIZAR TABELA DE PENDRIVES
+// =========================================
+
+// Utiliza delegação de eventos para funcionar
+// mesmo quando o HTML é inserido dinamicamente.
+
+document.addEventListener('click', function (event) {
+
+    const botao = event.target.closest('#toggle-pendrives');
+
+    if (!botao) return;
+
+    const conteudo = document.getElementById('pendrives-content');
+    const texto = document.getElementById('pendrives-toggle-text');
+
+    if (!conteudo || !texto) return;
+
+    const expandido = conteudo.classList.contains('expanded');
+
+    if (expandido) {
+
+        // RECOLHER
+        conteudo.classList.remove('expanded');
+        conteudo.classList.add('collapsed');
+
+        botao.classList.remove('active');
+
+        texto.textContent = 'Ver todos';
+
+        botao.setAttribute('aria-expanded', 'false');
+
+    } else {
+
+        // EXPANDIR
+        conteudo.classList.remove('collapsed');
+        conteudo.classList.add('expanded');
+
+        botao.classList.add('active');
+
+        texto.textContent = 'Recolher';
+
+        botao.setAttribute('aria-expanded', 'true');
+
+    }
+
+});
+    </script>
+
     <article id="article-paginan2">
         <div class="voltar"><button id="BotaoVoltar" title="Voltar ao Topo" onclick="scrollToTop()"><i class="fa-solid fa-arrow-up"></i></button></div>
         <div class="descer"><button id="BotaoDescer" title="Descer a Página" onclick="scrollToLinks()"><i class="fa-solid fa-arrow-down"></i></button></div>
@@ -297,120 +347,74 @@
 
         </section>
 
+        <section class="n2-section pendrives-section">
 
-                    <section class="n2-section">
-                        <h2 class="n2-section-title">Responsáveis pelos pendrives no interior</h2>
-                        <div class="n2-table-wrap"><table align="left" id="table-pendrives">
-<tr>
-<td style="padding: 10px; background-color: #104E8B; 
-                                    color: white;
-                                    border-radius: 5px;"><b>Localidade</b></td>
-<td style="padding: 10px; background-color: #104E8B; 
-                                    color: white;
-                                    border-radius: 5px;"><b>Responsável</b></td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Arapongas</td>
-<td style="padding-left: 10px;">José Dias de Oliva</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Bandeirantes</td>
-<td style="padding-left: 10px;">Paulo Mario Sato</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Cambé</td>
-<td style="padding-left: 10px;">Sérgio Kazuo Onichi</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Campo Mourão</td>
-<td style="padding-left: 10px;">Ana Carolina da Cunha Mendes Palma</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Cascavel</td>
-<td style="padding-left: 10px;">Jeferson Elias Barth</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Castro</td>
-<td style="padding-left: 10px;">Douglas Luciano</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Cornélio Procópio</td>
-<td style="padding-left: 10px;">Denis Sawaki (2ª VDT)</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Foz do Iguaçu</td>
-<td style="padding-left: 10px;">Aparecida Nandi</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Francisco Beltrão</td>
-<td style="padding-left: 10px;">Airton José Cecchin</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Guarapuava</td>
-<td style="padding-left: 10px;">Alexandre Calleya</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Irati</td>
-<td style="padding-left: 10px;">Wayne Rodrigues</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Ivaiporã</td>
-<td style="padding-left: 10px;">Eliane Vicente</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Jacarezinho</td>
-<td style="padding-left: 10px;">Marcelo Lopes da Silva</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Jaguariaíva</td>
-<td style="padding-left: 10px;">Fernanda Lorenzet</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Palmas</td>
-<td style="padding-left: 10px;">Caio Carvalho</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Palotina</td>
-<td style="padding-left: 10px;">Camila Ribeiro</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Pato Branco</td>
-<td style="padding-left: 10px;">Maria do Carmo Barbosa Leite</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Ponta Grossa</td>
-<td style="padding-left: 10px;">Ana Maria Bubniak</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Porecatu</td>
-<td style="padding-left: 10px;">José Carlos de Souza Silva</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Rolândia</td>
-<td style="padding-left: 10px;">Luiz Alexandre Morinaga Nagima</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Santo A. da Platina</td>
-<td style="padding-left: 10px;">Cristina Levatti</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Telêmaco Borba</td>
-<td style="padding-left: 10px;">Karen Roca</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Umuarama</td>
-<td style="padding-left: 10px;">Rubeleno Alves dos Santos</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">União da Vitória</td>
-<td style="padding-left: 10px;">Sérgio Sloboda</td>
-</tr>
-<tr>
-<td style="padding-left: 10px;">Wenceslau Braz</td>
-<td style="padding-left: 10px;">Silvana Rosa do Nascimento</td>
-</tr>
-</table></div>
-                    </section>
+            <div class="pendrives-header">
+                <h2 class="n2-section-title">
+                    Responsáveis pelos pendrives no interior
+                </h2>
+
+                <button type="button"
+        class="pendrives-toggle"
+        id="toggle-pendrives"
+        aria-expanded="false"
+        aria-controls="pendrives-content">
+
+                    <span id="pendrives-toggle-text">Ver todos</span>
+                    <i class="fas fa-chevron-down" id="pendrives-toggle-icon"></i>
+
+                </button>
+            </div>
+
+            <div class="pendrives-content collapsed" id="pendrives-content">
+
+                <div class="pendrives-table-wrap">
+
+                    <table class="pendrives-table" id="table-pendrives">
+
+                        <thead>
+                            <tr>
+                                <th>Localidade</th>
+                                <th>Responsável</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr><td>Arapongas</td><td>José Dias de Oliva</td></tr>
+                            <tr><td>Bandeirantes</td><td>Paulo Mario Sato</td></tr>
+                            <tr><td>Cambé</td><td>Sérgio Kazuo Onichi</td></tr>
+                            <tr><td>Campo Mourão</td><td>Ana Carolina da Cunha Mendes Palma</td></tr>
+                            <tr><td>Cascavel</td><td>Jeferson Elias Barth</td></tr>
+                            <tr><td>Castro</td><td>Douglas Luciano</td></tr>
+                            <tr><td>Cornélio Procópio</td><td>Denis Sawaki (2ª VDT)</td></tr>
+                            <tr><td>Foz do Iguaçu</td><td>Aparecida Nandi</td></tr>
+                            <tr><td>Francisco Beltrão</td><td>Airton José Cecchin</td></tr>
+                            <tr><td>Guarapuava</td><td>Alexandre Calleya</td></tr>
+                            <tr><td>Irati</td><td>Wayne Rodrigues</td></tr>
+                            <tr><td>Ivaiporã</td><td>Eliane Vicente</td></tr>
+                            <tr><td>Jacarezinho</td><td>Marcelo Lopes da Silva</td></tr>
+                            <tr><td>Jaguariaíva</td><td>Fernanda Lorenzet</td></tr>
+                            <tr><td>Palmas</td><td>Caio Carvalho</td></tr>
+                            <tr><td>Palotina</td><td>Camila Ribeiro</td></tr>
+                            <tr><td>Pato Branco</td><td>Maria do Carmo Barbosa Leite</td></tr>
+                            <tr><td>Ponta Grossa</td><td>Ana Maria Bubniak</td></tr>
+                            <tr><td>Porecatu</td><td>José Carlos de Souza Silva</td></tr>
+                            <tr><td>Rolândia</td><td>Luiz Alexandre Morinaga Nagima</td></tr>
+                            <tr><td>Santo A. da Platina</td><td>Cristina Levatti</td></tr>
+                            <tr><td>Telêmaco Borba</td><td>Karen Roca</td></tr>
+                            <tr><td>Umuarama</td><td>Rubeleno Alves dos Santos</td></tr>
+                            <tr><td>União da Vitória</td><td>Sérgio Sloboda</td></tr>
+                            <tr><td>Wenceslau Braz</td><td>Silvana Rosa do Nascimento</td></tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
                 </div>
 
                 <aside class="n2-column">
@@ -495,6 +499,7 @@
             </div>
         </main>
 
+        <br><br><br>
 
         <script>
 

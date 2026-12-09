@@ -545,64 +545,269 @@
     width: 100%;
 }
 
-#article-paginan2 #table-pendrives {
-    width: 100% !important;
-    max-width: 720px !important;
-    margin: 0 auto !important;
+.pendrives-section {
+    width: 100%;
+    box-sizing: border-box;
+}
 
-    border-collapse: separate !important;
-    border-spacing: 0 4px;
+/* Cabeçalho */
 
-    table-layout: fixed !important;
+.pendrives-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.pendrives-header .n2-section-title {
+    margin-bottom: 0;
+}
+
+/* Botão expandir/recolher */
+
+.pendrives-toggle {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 8px 13px;
+
+    background: #f1f5f9;
+    color: #104E8B;
+
+    border: 1px solid #dce5ef;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: all 0.2s ease;
+}
+
+.pendrives-toggle:hover {
+    background: #104E8B;
+    color: #fff;
+    border-color: #104E8B;
+}
+
+.pendrives-toggle i {
+    font-size: 11px;
+    transition: transform 0.3s ease;
+}
+
+/* Rotação do ícone */
+
+.pendrives-toggle.active i {
+    transform: rotate(180deg);
+}
+
+/* Área expansível */
+
+.pendrives-content {
+    position: relative;
+    overflow: hidden;
+
+    transition: max-height 0.4s ease;
+}
+
+/* Estado minimizado (Definir tamanho inicial da tabela) */
+
+.pendrives-content.collapsed {
+    max-height: 265px;
+}
+
+/* Gradiente indicando que existem mais registros */
+
+.pendrives-content.collapsed::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 55px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255,255,255,0),
+        rgba(255,255,255,1)
+    );
+
+    pointer-events: none;
+}
+
+/* Estado expandido */
+
+.pendrives-content.expanded {
+    max-height: 2000px;
+}
+
+/* Container da tabela */
+
+.pendrives-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tabela */
+
+.pendrives-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+
     font-size: 13px;
+    color: #343a40;
 }
 
-#article-paginan2 #table-pendrives td {
-    padding: 9px 13px !important;
-    vertical-align: middle !important;
-    text-align: left !important;
-    border-left: 0 !important;
-    border-right: 0 !important;
+/* Cabeçalho da tabela */
+
+.pendrives-table thead th {
+    background: #104E8B;
+    color: #fff;
+
+    padding: 12px 15px;
+
+    text-align: left;
+    font-weight: 600;
+
+    border: none;
 }
 
-/* CABEÇALHO */
-
-#article-paginan2 #table-pendrives tr:first-child td {
-    padding: 11px 13px !important;
-
-    color: #fff !important;
-    background: var(--n2-dark) !important;
-
-    border: 0 !important;
-    font-weight: 700;
-}
-
-#article-paginan2 #table-pendrives tr:first-child td:first-child {
+.pendrives-table thead th:first-child {
     border-radius: 7px 0 0 7px;
+    width: 48%;
 }
 
-#article-paginan2 #table-pendrives tr:first-child td:last-child {
+.pendrives-table thead th:last-child {
     border-radius: 0 7px 7px 0;
 }
 
-/* LINHAS */
+/* Células */
 
-#article-paginan2 #table-pendrives tr:not(:first-child) td {
-    padding: 9px 13px !important;
-    border: 0 !important;
-    background: #f7f7f7;
+.pendrives-table tbody td {
+    padding: 11px 15px;
+    border: none;
+
+    line-height: 1.4;
+    vertical-align: middle;
 }
 
-#article-paginan2 #table-pendrives tr:not(:first-child):nth-child(odd) td {
+/* Linhas alternadas */
+
+.pendrives-table tbody tr:nth-child(odd) {
+    background: #f5f6f8;
+}
+
+.pendrives-table tbody tr:nth-child(even) {
     background: #fff;
 }
 
-#article-paginan2 #table-pendrives tr:not(:first-child) td:first-child {
-    border-radius: 6px 0 0 6px;
+/* Arredondamento e destaque ao passar o mouse */
+
+.pendrives-table tbody tr:hover {
+    background: #eaf2fa;
+    transition: background 0.2s ease;
 }
 
-#article-paginan2 #table-pendrives tr:not(:first-child) td:last-child {
-    border-radius: 0 6px 6px 0;
+/* =========================================
+   AJUSTES FINAIS - TABELA DE PENDRIVES
+========================================= */
+
+/* Alinhamento e largura */
+#article-paginan2 .pendrives-table-wrap {
+    display: block !important;
+    width: 100% !important;
+}
+
+#article-paginan2 .pendrives-table {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    table-layout: fixed !important;
+    border-spacing: 0 3px !important;
+}
+
+/* Cabeçalho */
+#article-paginan2 .pendrives-table thead th {
+    color: #fff !important;
+    background: #104E8B !important;
+    border: none !important;
+    text-align: left !important;
+    padding: 11px 13px !important;
+}
+
+/* Arredondamento do cabeçalho */
+#article-paginan2 .pendrives-table thead th:first-child {
+    border-radius: 7px 0 0 7px !important;
+}
+
+#article-paginan2 .pendrives-table thead th:last-child {
+    border-radius: 0 7px 7px 0 !important;
+}
+
+/* Células */
+#article-paginan2 .pendrives-table tbody td {
+    border: none !important;
+    padding: 10px 13px !important;
+    color: #343a40 !important;
+    text-align: left !important;
+}
+
+/* Linhas alternadas */
+#article-paginan2 .pendrives-table tbody tr:nth-child(odd) td {
+    background: #f3f4f6 !important;
+}
+
+#article-paginan2 .pendrives-table tbody tr:nth-child(even) td {
+    background: #fff !important;
+}
+
+/* Arredondamento das linhas */
+#article-paginan2 .pendrives-table tbody td:first-child {
+    border-radius: 6px 0 0 6px !important;
+}
+
+#article-paginan2 .pendrives-table tbody td:last-child {
+    border-radius: 0 6px 6px 0 !important;
+}
+
+/* Efeito ao passar o mouse */
+#article-paginan2 .pendrives-table tbody tr:hover td {
+    background: #eaf2fa !important;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    .pendrives-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pendrives-toggle {
+        align-self: flex-end;
+    }
+
+    .pendrives-table {
+        font-size: 12px;
+    }
+
+    .pendrives-table thead th,
+    .pendrives-table tbody td {
+        padding: 10px 8px;
+    }
+
+    .pendrives-table thead th:first-child {
+        width: 40%;
+    }
+
 }
 
 /* =========================================================
@@ -889,3 +1094,4 @@
     width: 100%;
     box-sizing: border-box;
 }
+

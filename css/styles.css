@@ -40,7 +40,7 @@ a {color: BLACK;text-decoration:none;}
 }
 
 #p_atalhos_windows:hover {
-    color: #4a4a4a;;
+    color: #ef314c;
     text-decoration: underline;
 }
 
@@ -1081,7 +1081,7 @@ display: none;
 }
 
 .lista_atalho_windows li:hover a {
-    color: #0000EE !important;
+    color: #ef314c !important;
 }
 
 .menu-container {
