@@ -536,3 +536,20 @@ div[id^="maiss_ramais_"] a:hover::after {
                 #article-paginan1 #div_lista_informacoes > div { padding: 12px; }
                 #article-paginan1 #pesquisa { width: 100% !important; }
             }
+
+/* TABELAS DE FILTRO */
+
+#div_filtro_informacoes #tabela_filtro_paginan1 {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#div_filtro_informacoes #tabela_filtro_paginan1 td {
+    padding: 12px;
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+}
+
+#article-paginan1 #lista_filtro_paginan1 li {
+    margin: 10px 0;
+}

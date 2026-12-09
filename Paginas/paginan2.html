@@ -443,7 +443,7 @@
                         </div>
                     </section>
 
-                    <section id="div_lista_informacoes_2" class="n2-section n2-info-section">
+                <section id="div_lista_informacoes_2" class="n2-section n2-info-section">
                 <h2 class="n2-section-title">Lista de Informações Adversas</h2>
                 <p class="n2-info-description">Dicas, informações e curiosidades sobre situações atendidas pelo N2 da Central de Serviços de TI.</p>
                 <div>
@@ -484,7 +484,7 @@
                                             </p>
                                         </td>
                                     </tr>
-                            </table>
+                                </table>
                             </li>          
                             </span>
                         </div></ul>
@@ -497,13 +497,25 @@
 
 
         <script>
-            function limpar_filtro() { $('#lista_filtro_2 li').hide(); }
-            function filtrar_informacoes() {
-                var termo = $('#pesquisa_2').val().toUpperCase();
-                $('#lista_filtro_2 li').each(function () {
-                    $(this).toggle(termo !== '' && $(this).text().toUpperCase().indexOf(termo) !== -1);
-                });
-            }
+
+        function limpar_filtro() {
+            $('#lista_filtro_2 li').hide();
+        }
+
+        function filtrar_informacoes() {
+            var termo = $('#pesquisa_2').val().toUpperCase();
+
+            $('#lista_filtro_2 li').each(function () {
+
+                // Captura todo o HTML do elemento, incluindo comentários
+                var conteudo = this.innerHTML.toUpperCase();
+
+                $(this).toggle(
+                    termo !== '' && conteudo.indexOf(termo) !== -1
+                );
+            });
+        }
+
         </script>
     </article>
     <script src="../js/footer.js"></script>
