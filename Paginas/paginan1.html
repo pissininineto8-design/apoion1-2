@@ -317,7 +317,10 @@
                             <p><b><span style="color: #f00;">Atenção!</b></span> Para pesquisa de informações específicas sobre sistemas do TRT9 e convênios, acesse a página de <a id="a_sistemas" href="sistemas.html">Sistemas</a>.</p><br>
 
                             <font> <input type="search" id="pesquisa" placeholder="Digite o termo para pesquisa..." oninput="limpar_filtro()" style="width: 350px;"> </font> 
-                            <button type="button" id="botao1" onclick="filtrar_informacoes(), leiaMais()">Filtrar</button><br>
+                            <button type="button" id="botao1"
+                                onclick="filtrar_informacoes(); leiaMais(); botao_rolarParaInformacoesAdversas();">
+                                Filtrar
+                            </button><br>
         
                         </div><br>
         

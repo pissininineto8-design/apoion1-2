@@ -66,26 +66,98 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (elemento) {
 
-            // inicia no topo
+            // =====================================
+            // CONFIGURAÇÃO DA POSIÇÃO DE ROLAGEM
+            // =====================================
+
+            const deslocamento = 320; // Distância do topo em pixels
+
+            // =====================================
+            // EXECUÇÃO
+            // =====================================
+
             window.scrollTo(0, 0);
 
             setTimeout(() => {
 
-                elemento.scrollIntoView({
-                    behavior: "smooth",
-                    block: "center"
+                // Calcula a posição real do elemento
+                const posicaoElemento =
+                    elemento.getBoundingClientRect().top + window.scrollY;
+
+                // Calcula onde a página deve parar
+                const posicaoFinal = posicaoElemento - deslocamento;
+
+                // Executa a rolagem
+                window.scrollTo({
+                    top: posicaoFinal,
+                    behavior: "smooth"
                 });
 
+                // Destaca o elemento
                 elemento.classList.add("destacado2");
 
                 setTimeout(() => {
                     elemento.classList.remove("destacado2");
                 }, 1600);
 
-            }, 300);
+            }, 500);
+
         }
     }
 });
+
+
+
+// =====================================
+// FUNÇÃO DE ROLAGEM PARA INFORMAÇÕES
+// =====================================
+
+function botao_rolarParaInformacoesAdversas() {
+
+    const elemento = document.getElementById("informacoes_adversas");
+
+    if (elemento) {
+
+        // DISTÂNCIA DO ELEMENTO EM RELAÇÃO AO TOPO
+        const deslocamento = 60;
+
+        const posicaoElemento =
+            elemento.getBoundingClientRect().top + window.scrollY;
+
+        const posicaoFinal = posicaoElemento - deslocamento;
+
+        window.scrollTo({
+            top: posicaoFinal,
+            behavior: "smooth"
+        });
+
+    }
+}
+
+
+// =====================================
+// CHAMADA PELA URL (ÂNCORA)
+// =====================================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const params = new URLSearchParams(window.location.search);
+    const destino = params.get("destino");
+
+    if (destino === "informacoes_adversas") {
+
+        window.scrollTo(0, 0);
+
+        setTimeout(() => {
+            rolarParaInformacoesAdversas();
+        }, 500);
+
+    }
+
+});
+
+
+
 
 document.addEventListener("DOMContentLoaded", function () {
 
