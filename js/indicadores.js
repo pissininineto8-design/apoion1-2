@@ -4,8 +4,6 @@ document.addEventListener("DOMContentLoaded", function () {
        DADOS DOS INDICADORES
     ========================================= */
 
-    const dataReferencia = "09/12/2026";
-
     const indicadores = [
 
         {
@@ -14,7 +12,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 97,
             operador: ">=",
             unidade: "%",
-            resultado: 97.23,
             gid: 20
         },
 
@@ -24,7 +21,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 39,
             operador: "<=",
             unidade: "s",
-            resultado: 11,
             gid: 10
         },
 
@@ -34,7 +30,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 80,
             operador: ">=",
             unidade: "%",
-            resultado: 93.83,
             gid: 10
         },
 
@@ -44,7 +39,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 70,
             operador: ">=",
             unidade: "%",
-            resultado: 92.17,
             gid: 20
         },
 
@@ -54,7 +48,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 95,
             operador: ">=",
             unidade: "%",
-            resultado: 78.50,
             gid: 30
         },
 
@@ -64,7 +57,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 100,
             operador: "=",
             unidade: "%",
-            resultado: 99.27,
             gid: 10
         },
 
@@ -74,7 +66,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 98,
             operador: ">=",
             unidade: "%",
-            resultado: 98.95,
             gid: 30
         },
 
@@ -84,7 +75,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 50,
             operador: ">=",
             unidade: "%",
-            resultado: 44.33,
             gid: 10
         },
 
@@ -94,7 +84,6 @@ document.addEventListener("DOMContentLoaded", function () {
             meta: 98,
             operador: ">=",
             unidade: "%",
-            resultado: 95.67,
             gid: 60
         }
 
@@ -291,11 +280,171 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    /* =========================================
-       CARREGAMENTO INICIAL
-    ========================================= */
+/* =========================================
+   CARREGAR INDICADORES DO ARQUIVO JSON
+========================================= */
 
-    renderizarIndicadores(indicadores, dataReferencia);
+let carregandoIndicadores = false;
+let indicadoresCarregados = false;
+
+async function carregarIndicadores() {
+
+    // Evita consultas simultâneas
+    if (carregandoIndicadores) return;
+
+    carregandoIndicadores = true;
+
+    const container = document.getElementById(
+        "lista-indicadores"
+    );
+
+    const elementoData = document.getElementById(
+        "data-atualizacao"
+    );
+
+    try {
+
+        // Consulta o JSON evitando o cache do navegador
+        const resposta = await fetch(
+            "dados/indicadores.json?v=" + Date.now(),
+            {
+                cache: "no-store"
+            }
+        );
+
+        if (!resposta.ok) {
+
+            throw new Error(
+                "Erro HTTP: " + resposta.status
+            );
+
+        }
+
+        const dados = await resposta.json();
+
+
+        /* VALIDAR O ARQUIVO JSON */
+
+        if (
+            !dados.dataReferencia ||
+            !dados.resultados
+        ) {
+
+            throw new Error(
+                "Estrutura do JSON inválida."
+            );
+
+        }
+
+
+        /* ASSOCIAR RESULTADOS AOS INDICADORES */
+
+        const indicadoresAtualizados = indicadores.map(item => {
+
+            const resultado = dados.resultados[item.codigo];
+
+            if (
+                typeof resultado !== "number" ||
+                !Number.isFinite(resultado) ||
+                resultado < 0 ||
+                (item.unidade === "%" && resultado > 100)
+            ) {
+
+                throw new Error(
+                    "Resultado inválido: " + item.codigo
+                );
+
+            }
+
+            return {
+
+                ...item,
+
+                resultado: resultado
+
+            };
+
+        });
+
+
+        /* ATUALIZAR OS CARDS */
+
+        renderizarIndicadores(
+            indicadoresAtualizados,
+            dados.dataReferencia
+        );
+
+        indicadoresCarregados = true;
+
+        if (elementoData) {
+            elementoData.title = "";
+        }
+
+        console.log(
+            "Indicadores atualizados com sucesso."
+        );
+
+    } catch (erro) {
+
+        console.error(
+            "Erro ao carregar indicadores:",
+            erro
+        );
+
+        // Exibe uma mensagem caso seja o primeiro acesso
+        if (!indicadoresCarregados && container) {
+
+            container.textContent =
+                "Não foi possível carregar os indicadores.";
+
+        }
+
+        // Preserva os últimos resultados válidos
+        if (elementoData) {
+
+            if (indicadoresCarregados) {
+
+                elementoData.textContent =
+                    elementoData.textContent
+                        .replace(" (sem conexão)", "")
+                    + " (sem conexão)";
+
+            } else {
+
+                elementoData.textContent =
+                    "Indisponível";
+
+            }
+
+            elementoData.title =
+                "Não foi possível consultar o arquivo JSON.";
+
+        }
+
+    } finally {
+
+        carregandoIndicadores = false;
+
+    }
+
+}
+
+
+/* =========================================
+   CARREGAMENTO INICIAL
+========================================= */
+
+carregarIndicadores();
+
+
+/* =========================================
+   ATUALIZAÇÃO AUTOMÁTICA A CADA 5 MINUTOS
+========================================= */
+
+setInterval(
+    carregarIndicadores,
+    5 * 60 * 1000
+);
 
 
     /* =========================================
