@@ -8,31 +8,28 @@
     <meta http-equiv="Expires" content="0">
     <link rel="icon" type="image/png" href="Imagens/favicon.png">
     <link rel="shortcut icon" href="Imagens/favicon.png" type="image/png">
-    <link rel="stylesheet" href="css/index.css?v=0.1.35">
-    <link rel="stylesheet" href="css/styles.css?v=0.1.35">
+    <link rel="stylesheet" href="css/index.css?v=0.1.35"> <!-- Versionamento do CSS -->
+    <link rel="stylesheet" href="css/styles.css?v=0.1.35"> <!-- Versionamento do CSS -->
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/banner.css">
     <link rel="stylesheet" href="css/avisos.css">
+    <link rel="stylesheet" href="css/indicadores.css">
     <link rel="stylesheet" href="css/popup_duvidas.css">
     <link rel="stylesheet" href="css/consulta_processual.css">
     <script src="js/script_index.js"></script>
     <script src="js/scroll.js"></script>
     <script src="js/ancoras.js"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-    <!-- Versionamento JS e CSS-->
-    
-
-
 </head>
 <body>
 
     <script src="js/redimensoes_footer_header.js"></script>
     <script src="js/header_index.js"></script><br>
-    <script src="js/popup_duvidas.js"></script> 
+    <script src="js/popup_duvidas.js"></script>
+    <script src="js/indicadores.js"></script>
 
     <script>
-        document.addEventListener('DOMContentLoaded',showSlides());
+        document.addEventListener('DOMContentLoaded', showSlides);
     </script>
 
         <script>
@@ -205,12 +202,12 @@
     const conteudo = document.getElementById("painel-avisos");
     if (!conteudo) return;
 
-    const linhas = conteudo.querySelectorAll("li").length;
+    //const linhas = conteudo.querySelectorAll("li").length; Define com quantas linhas começa a rolagem
 
-    if (linhas < 6) {
-        conteudo.scrollTop = 0;
-        return;
-    }
+    //if (linhas < 6) {
+    //    conteudo.scrollTop = 0;
+    //    return;
+    //}
 
     const total = conteudo.scrollHeight - conteudo.clientHeight;
     if (total <= 0) return;
@@ -312,9 +309,64 @@
                     </ul>
                 </div>
                     
-                </div>
-                <button id="expandirPainel" onclick="toggleFullscreen()">⤢ Expandir</button>
-            </div><br><br><br><br>
+</div>
+</div>
+
+<div class="acoes-painel">
+    <button id="expandirPainel" onclick="toggleFullscreen()">
+        ⤢ Expandir
+    </button>
+</div>
+
+<!-- PAINEL DE INDICADORES -->
+<section id="painel-indicadores" class="indicadores-recolhidos">
+
+    <div class="indicadores-header">
+
+        <div>
+            <h2>
+                <i class="bi bi-bar-chart-line-fill"></i>
+                INDICADORES DE DESEMPENHO N1
+            </h2>
+
+            <span class="indicadores-subtitulo">
+                Acompanhamento das metas da CSTI
+            </span>
+        </div>
+
+        <div class="indicadores-acoes">
+
+            <div class="indicadores-atualizacao">
+                <i class="bi bi-clock-history"></i>
+                Atualizado em:
+                <strong id="data-atualizacao"></strong>
+            </div>
+
+            <button
+                type="button"
+                id="toggleIndicadores"
+                aria-expanded="false"
+                aria-controls="lista-indicadores">
+
+                <span id="textoToggleIndicadores">
+                    Exibir indicadores
+                </span>
+
+                <i class="bi bi-chevron-down"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="lista-indicadores" class="indicadores-grid">
+        <!-- Indicadores inseridos pelo JavaScript -->
+    </div>
+
+</section>           
+
+            <br><br><br><br>
         </article>
 
         <div id="container">
