@@ -3,6 +3,7 @@
 <head>
     <title>Redirecionamento</title>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="../Imagens/favicon.png">
     <link rel="shortcut icon" href="../Imagens/favicon.png" type="image/png">
     <link rel="stylesheet" href="../css/index.css">
@@ -18,7 +19,7 @@
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css">
 </head>
-<body>
+<body class="pagina-redirecionamento">
     <script src="../js/redimensoes_footer_header.js"></script>
     <script src="../js/header.js"></script>
     <script src="../js/popup_duvidas.js"></script> 
@@ -75,35 +76,6 @@
             document.head.appendChild(style);
         });
 
-    </script>
-
-            <script>
-        $(document).ready(function () {
-            function adjustElementSize() {
-                if ($(window).width() < 900) {
-                    // Defina as dimensões desejadas
-                    var customWidth = '180%'; // Largura desejada em porcentagem
-                    // Aplica a largura aos elementos footer e header
-                    $('footer, header').css({
-                        'width': customWidth,
-                    });
-                } else {
-                    // Caso contrário, remova as dimensões aplicadas
-                    $('footer, header').css({
-                        'width': '',
-                        'height': ''
-                    });
-                }
-            }
-
-            // Chame a função ao carregar a página
-            adjustElementSize();
-
-            // Chame a função ao redimensionar a janela
-            $(window).resize(function () {
-                adjustElementSize();
-            });
-        });
     </script>
 
     <!-- Código para o Botão de Exportar a Planilha -->
@@ -3423,7 +3395,9 @@
 
             <!-- Tabela / Respostas -->
 
-            <table id="tabela_redirecionamento">
+            <div class="tabela-redirecionamento-wrapper">
+
+    <table id="tabela_redirecionamento">
 
                 <thead>
                     <tr>
@@ -5798,6 +5772,7 @@
                 </tr>
           
             </table>
+            </div>
             <br>
 
             <br><br>

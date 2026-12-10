@@ -312,7 +312,7 @@ const rodape=
     "<br><br>"+
 "</div>" +
 "</div>" +
-"<p id='versao'>Vers&atilde;o 0.1.36</p>"+
+"<p id='versao'>Vers&atilde;o 0.1.40</p>"+
 "</article>"+
 "</footer>"
 foot.innerHTML+=rodape
