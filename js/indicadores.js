@@ -1,168 +1,327 @@
 document.addEventListener("DOMContentLoaded", function () {
 
+    /* =========================================
+       DADOS DOS INDICADORES
+    ========================================= */
+
+    const dataReferencia = "09/12/2026";
+
     const indicadores = [
 
         {
             codigo: "ISAPN1",
             descricao: "Índice de ligações telefônicas atendidas",
-            meta: ">= 97%",
-            resultado: 100.00,
-            gid: 20,
-            dentro: true
+            meta: 97,
+            operador: ">=",
+            unidade: "%",
+            resultado: 97.23,
+            gid: 20
         },
 
         {
             codigo: "ISAPN2",
             descricao: "Tempo médio na fila de espera",
-            meta: "<= 39s",
-            resultado: 100.00,
-            gid: 10,
-            dentro: true
+            meta: 39,
+            operador: "<=",
+            unidade: "s",
+            resultado: 11,
+            gid: 10
         },
 
         {
             codigo: "ISAPN3",
             descricao: "Índice de ligações telefônicas atendidas em até 39 segundos",
-            meta: ">= 80%",
-            resultado: 100.00,
-            gid: 10,
-            dentro: true
+            meta: 80,
+            operador: ">=",
+            unidade: "%",
+            resultado: 93.83,
+            gid: 10
         },
 
         {
             codigo: "ISAPN4",
             descricao: "Índice de chamados atendidos em até 10 minutos do registro inicial",
-            meta: ">= 70%",
-            resultado: 100.00,
-            gid: 20,
-            dentro: true
+            meta: 70,
+            operador: ">=",
+            unidade: "%",
+            resultado: 92.17,
+            gid: 20
         },
 
         {
             codigo: "ISAPN5",
             descricao: "Índice de chamados tratados em até 40 minutos",
-            meta: ">= 95%",
-            resultado: 82.63,
-            gid: 30,
-            dentro: false
+            meta: 95,
+            operador: ">=",
+            unidade: "%",
+            resultado: 78.50,
+            gid: 30
         },
 
         {
             codigo: "ISAPN6",
             descricao: "Índice de chamados tratados em até 12 horas úteis",
-            meta: "= 100%",
+            meta: 100,
+            operador: "=",
+            unidade: "%",
             resultado: 99.27,
-            gid: 10,
-            dentro: false
+            gid: 10
         },
 
         {
             codigo: "ISMQA1",
             descricao: "Índice de chamados resolvidos e não devolvidos após encerramento",
-            meta: ">= 98%",
-            resultado: 100.00,
-            gid: 30,
-            dentro: true
+            meta: 98,
+            operador: ">=",
+            unidade: "%",
+            resultado: 98.95,
+            gid: 30
         },
 
         {
             codigo: "ISMQA2",
             descricao: "Índice de chamados resolvidos diretamente no N1, sem redirecionamento",
-            meta: ">= 50%",
-            resultado: 88.66,
-            gid: 10,
-            dentro: true
+            meta: 50,
+            operador: ">=",
+            unidade: "%",
+            resultado: 44.33,
+            gid: 10
         },
 
         {
             codigo: "ISMQA3",
             descricao: "Índice de conformidade técnica",
-            meta: ">= 98%",
-            resultado: 97.62,
-            gid: 60,
-            dentro: false
+            meta: 98,
+            operador: ">=",
+            unidade: "%",
+            resultado: 95.67,
+            gid: 60
         }
 
     ];
 
-    const container = document.getElementById("lista-indicadores");
 
-    container.innerHTML = indicadores.map(item => {
+    /* =========================================
+       VERIFICAR CUMPRIMENTO DA META
+    ========================================= */
 
-        const classe = item.dentro ? "dentro-meta" : "fora-meta";
+    function verificarMeta(item) {
 
-        const status = item.dentro
-            ? "Dentro da Meta"
-            : "Fora da Meta";
+        switch (item.operador) {
 
-        const progresso = Math.min(item.resultado, 100);
+            case ">=":
+                return item.resultado >= item.meta;
 
-        return `
+            case "<=":
+                return item.resultado <= item.meta;
 
-            <div class="indicador-card ${classe}">
+            case "=":
+                return item.resultado === item.meta;
 
-                <div class="indicador-topo">
-                    <span class="indicador-codigo">
-                        ${item.codigo}
-                    </span>
+            default:
+                return false;
 
-                    <span class="indicador-gid">
-                        GID: ${item.gid}
-                    </span>
-                </div>
+        }
 
-                <div class="indicador-descricao">
-                    ${item.descricao}
-                </div>
+    }
 
-                <div class="indicador-resultado">
-                    ${item.resultado.toFixed(2).replace(".", ",")}%
-                </div>
 
-                <div class="indicador-barra">
-                    <div class="indicador-progresso"
-                         style="width: ${progresso}%">
+    /* =========================================
+       CALCULAR BARRA DE PROGRESSO
+    ========================================= */
+
+    function calcularProgresso(item) {
+
+        // Meta atingida: barra completamente preenchida
+        if (verificarMeta(item)) {
+            return 100;
+        }
+
+        let progresso = 0;
+
+        // Indicadores em que menor é melhor
+        if (item.operador === "<=") {
+
+            progresso = (item.meta / item.resultado) * 100;
+
+        }
+
+        // Indicadores em que maior é melhor
+        else {
+
+            progresso = (item.resultado / item.meta) * 100;
+
+        }
+
+        return Math.max(0, Math.min(progresso, 100));
+
+    }
+
+
+    /* =========================================
+       FORMATAR RESULTADO
+    ========================================= */
+
+    function formatarResultado(item) {
+
+        // Indicadores medidos em segundos
+        if (item.unidade === "s") {
+
+            return item.resultado.toLocaleString("pt-BR", {
+                maximumFractionDigits: 2
+            }) + "s";
+
+        }
+
+        // Indicadores medidos em porcentagem
+        return item.resultado.toLocaleString("pt-BR", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        }) + "%";
+
+    }
+
+
+    /* =========================================
+       FORMATAR TEXTO DA META
+    ========================================= */
+
+    function formatarMeta(item) {
+
+        const operadores = {
+            ">=": "≥",
+            "<=": "≤",
+            "=": "="
+        };
+
+        return `${operadores[item.operador]} ${item.meta}${item.unidade}`;
+
+    }
+
+
+    /* =========================================
+       RENDERIZAR INDICADORES
+    ========================================= */
+
+    function renderizarIndicadores(dados, referencia) {
+
+        const container = document.getElementById(
+            "lista-indicadores"
+        );
+
+        if (!container) return;
+
+        container.innerHTML = dados.map(item => {
+
+            const dentro = verificarMeta(item);
+
+            const classe = dentro
+                ? "dentro-meta"
+                : "fora-meta";
+
+            const status = dentro
+                ? "Dentro da Meta"
+                : "Fora da Meta";
+
+            const progresso = calcularProgresso(item);
+
+            const resultado = formatarResultado(item);
+
+            const meta = formatarMeta(item);
+
+            return `
+
+                <div class="indicador-card ${classe}">
+
+                    <div class="indicador-topo">
+
+                        <span class="indicador-codigo">
+                            ${item.codigo}
+                        </span>
+
+                        <span class="indicador-gid">
+                            GID: ${item.gid}
+                        </span>
+
                     </div>
+
+                    <div class="indicador-descricao">
+                        ${item.descricao}
+                    </div>
+
+                    <div class="indicador-resultado">
+                        ${resultado}
+                    </div>
+
+                    <div class="indicador-barra">
+
+                        <div class="indicador-progresso"
+                             style="width: ${progresso}%">
+                        </div>
+
+                    </div>
+
+                    <div class="indicador-rodape">
+
+                        <span class="indicador-meta">
+                            Meta: ${meta}
+                        </span>
+
+                        <span class="indicador-status">
+                            ${status}
+                        </span>
+
+                    </div>
+
                 </div>
 
-                <div class="indicador-rodape">
+            `;
 
-                    <span class="indicador-meta">
-                        Meta: ${item.meta}
-                    </span>
+        }).join("");
 
-                    <span class="indicador-status">
-                        ${status}
-                    </span>
+        // Data de referência dos resultados
+        const elementoData = document.getElementById(
+            "data-atualizacao"
+        );
 
-                </div>
+        if (elementoData) {
+            elementoData.textContent = referencia;
+        }
 
-            </div>
+    }
 
-        `;
 
-    }).join("");
+    /* =========================================
+       CARREGAMENTO INICIAL
+    ========================================= */
 
-    // Data da última atualização
-    document.getElementById("data-atualizacao").textContent =
-        new Date().toLocaleDateString("pt-BR");
+    renderizarIndicadores(indicadores, dataReferencia);
 
-});
 
-/* =========================================
-   EXPANDIR E RECOLHER INDICADORES
-========================================= */
+    /* =========================================
+       EXPANDIR E RECOLHER INDICADORES
+    ========================================= */
 
-document.addEventListener("DOMContentLoaded", function () {
+    const painel = document.getElementById(
+        "painel-indicadores"
+    );
 
-    const painel = document.getElementById("painel-indicadores");
-    const botao = document.getElementById("toggleIndicadores");
-    const texto = document.getElementById("textoToggleIndicadores");
+    const botao = document.getElementById(
+        "toggleIndicadores"
+    );
+
+    const texto = document.getElementById(
+        "textoToggleIndicadores"
+    );
 
     if (!painel || !botao || !texto) return;
 
     // Inicia sempre recolhido
     painel.classList.add("indicadores-recolhidos");
+
+    texto.textContent = "Exibir indicadores";
+
+    botao.setAttribute("aria-expanded", "false");
 
     botao.addEventListener("click", function () {
 
