@@ -658,3 +658,112 @@
 #article-f:not(.fullscreen-panel) #painel-indicadores {
     margin-top: 10px !important;
 }
+
+/* =========================================
+   MODO EXPANDIDO - TELAS GRANDES E TV
+========================================= */
+
+@media (min-width: 1600px) {
+
+    /* MARGENS EXTERNAS DO PAINEL */
+
+    #article-f.fullscreen-panel {
+        padding: 35px 45px !important;
+        gap: 20px !important;
+    }
+
+    /* PAINEL DE AVISOS */
+
+    #article-f.fullscreen-panel #painel-avisos {
+        border-radius: 12px !important;
+    }
+
+    /* PAINEL DE INDICADORES */
+
+    #article-f.fullscreen-panel #painel-indicadores {
+        padding: 20px !important;
+        border-radius: 12px !important;
+    }
+
+    /* TÍTULO DOS INDICADORES */
+
+    #article-f.fullscreen-panel .indicadores-header h2 {
+        font-size: 22px !important;
+    }
+
+    #article-f.fullscreen-panel .indicadores-subtitulo {
+        font-size: 14px !important;
+    }
+
+    #article-f.fullscreen-panel .indicadores-atualizacao {
+        font-size: 13px !important;
+    }
+
+    /* DISTRIBUIÇÃO DOS CARDS */
+
+    #article-f.fullscreen-panel #lista-indicadores {
+        grid-template-columns:
+            repeat(auto-fit, minmax(175px, 1fr)) !important;
+
+        gap: 12px !important;
+    }
+
+    /* TAMANHO DOS CARDS */
+
+    #article-f.fullscreen-panel .indicador-card {
+        min-height: 175px !important;
+        padding: 12px !important;
+        border-radius: 9px !important;
+    }
+
+    /* CÓDIGO DO INDICADOR */
+
+    #article-f.fullscreen-panel .indicador-codigo {
+        font-size: 15px !important;
+    }
+
+    /* GID */
+
+    #article-f.fullscreen-panel .indicador-gid {
+        font-size: 11px !important;
+    }
+
+    /* DESCRIÇÃO */
+
+    #article-f.fullscreen-panel .indicador-descricao {
+        font-size: 13px !important;
+        line-height: 17px !important;
+        min-height: 68px !important;
+    }
+
+    /* PERCENTUAL ATINGIDO */
+
+    #article-f.fullscreen-panel .indicador-resultado {
+        font-size: 28px !important;
+        font-weight: 700 !important;
+    }
+
+    /* BARRA DE PROGRESSO */
+
+    #article-f.fullscreen-panel .indicador-barra {
+        height: 7px !important;
+        min-height: 7px !important;
+        margin-bottom: 10px !important;
+    }
+
+    /* META E STATUS */
+
+    #article-f.fullscreen-panel .indicador-rodape {
+        font-size: 12px !important;
+        line-height: 16px !important;
+        gap: 4px !important;
+    }
+
+    /* BOTÃO FECHAR */
+
+    #article-f.fullscreen-panel #expandirPainel {
+        font-size: 14px !important;
+        padding: 9px 15px !important;
+    }
+
+}
