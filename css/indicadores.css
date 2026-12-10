@@ -668,8 +668,8 @@
     /* MARGENS EXTERNAS DO PAINEL */
 
     #article-f.fullscreen-panel {
-        padding: 45px 55px !important;
-        gap: 20px !important;
+        padding: 60px 70px !important;
+        gap: 10px !important;
     }
 
     /* PAINEL DE AVISOS */
@@ -719,7 +719,7 @@
     /* CÓDIGO DO INDICADOR */
 
     #article-f.fullscreen-panel .indicador-codigo {
-        font-size: 15px !important;
+        font-size: 20px !important;
     }
 
     /* GID */
@@ -739,7 +739,7 @@
     /* PERCENTUAL ATINGIDO */
 
     #article-f.fullscreen-panel .indicador-resultado {
-        font-size: 28px !important;
+        font-size: 35px !important;
         font-weight: 700 !important;
     }
 
