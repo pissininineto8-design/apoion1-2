@@ -572,6 +572,58 @@
 }
 
 /* =========================================
+   FONTES DOS INDICADORES - MODO NORMAL
+========================================= */
+
+/* Título do painel */
+#article-f:not(.fullscreen-panel) .indicadores-header h2 {
+    font-size: 18px !important;
+}
+
+/* Subtítulo do painel */
+#article-f:not(.fullscreen-panel) .indicadores-subtitulo {
+    font-size: 12px !important;
+}
+
+/* Data de atualização */
+#article-f:not(.fullscreen-panel) .indicadores-atualizacao {
+    font-size: 12px !important;
+}
+
+/* Código do indicador (ISAPN1) */
+#article-f:not(.fullscreen-panel) .indicador-codigo {
+    font-size: 14px !important;
+}
+
+/* GID */
+#article-f:not(.fullscreen-panel) .indicador-gid {
+    font-size: 11px !important;
+}
+
+/* Descrição do indicador */
+#article-f:not(.fullscreen-panel) .indicador-descricao {
+    font-size: 12px !important;
+    line-height: 16px !important;
+}
+
+/* Percentual atingido */
+#article-f:not(.fullscreen-panel) .indicador-resultado {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+}
+
+/* Meta e status */
+#article-f:not(.fullscreen-panel) .indicador-rodape {
+    font-size: 12px !important;
+    line-height: 16px !important;
+}
+
+/* Botão Exibir/Ocultar indicadores */
+#article-f:not(.fullscreen-panel) #toggleIndicadores {
+    font-size: 12px !important;
+}
+
+/* =========================================
    MODO EXPANDIDO - SEMPRE EXIBE OS CARDS
 ========================================= */
 
@@ -719,7 +771,7 @@
     /* CÓDIGO DO INDICADOR */
 
     #article-f.fullscreen-panel .indicador-codigo {
-        font-size: 20px !important;
+        font-size: 25px !important;
     }
 
     /* GID */
