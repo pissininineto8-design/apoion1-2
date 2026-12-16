@@ -1,15 +1,15 @@
 {
-    "dataReferencia": "14/12/2026",
+    "dataReferencia": "15/12/2026",
 
     "resultados": {
-        "ISAPN1": 96.99,
-        "ISAPN2": 10,
-        "ISAPN3": 93.70,
-        "ISAPN4": 92.19,
-        "ISAPN5": 77.99,
+        "ISAPN1": 96.81,
+        "ISAPN2": 11,
+        "ISAPN3": 93.28,
+        "ISAPN4": 92.22,
+        "ISAPN5": 78.00,
         "ISAPN6": 99.26,
-        "ISMQA1": 98.85,
-        "ISMQA2": 44.01,
-        "ISMQA3": 95.69
+        "ISMQA1": 98.86,
+        "ISMQA2": 43.81,
+        "ISMQA3": 95.73
     }
 }
